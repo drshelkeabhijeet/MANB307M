@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "3fee8509-fdb7-44d7-86c2-aff08c25c30f",
+  "lecture_uuid": "a3fcd040-1a00-48b4-a494-7447670593c0",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 100,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "74631b93-4261-401e-b4f4-21863fc2a182",
+      "slide_number": 1,
+      "title": "Google Analytics, Web Analytics Tools, and Campaign Tracking",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Google Analytics, Web Analytics Tools, and Campaign Tracking"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from \u2014 "
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Google Analytics, Web Analytics Tools, and Campaign Tracking"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from \u2014 "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to Google Analytics, Web Analytics Tools, and Campaign Tracking. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "41b43f30-7757-4fc8-b04c-ccc009f0dfe7",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO14.1: Configure Google Analytics 4 (GA4): set up property, data streams, events, conve",
+            "LO14.2: Interpret GA4 reports: acquisition, engagement, monetisation, retention \u2014 drawin",
+            "LO14.3: Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Configure Google Analytics 4 (GA4): set up property, data streams, events, conve",
+              "Interpret GA4 reports: acquisition, engagement, monetisation, retention \u2014 drawin",
+              "Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "2ae75fa8-7ba3-47dc-b31b-d6b9a661a41c",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from \u2014 WhatsApp often appears under Direct), Engagement (pages, events, conversions), Monetisation (e-commerce funnel), Retention (cohort analysis), Demographics (metro vs. tier-2 city behaviour differences), Tech (75/25 mobile/desktop split)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from \u2014 WhatsApp often appears under Direct), Engagement (pages, events, conversions), Monetisation (e-commerce funnel), Retention (cohort analysis), Demographics (metro vs. tier-2 city behaviour differences), Tech (75/25 mobile/desktop split)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "a3c8d4e3-0281-4bbb-ba26-d384df9f5b38",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "UTM PARAMETERS: utm_source, utm_medium, utm_campaign, utm_content, utm_term \u2014 critical for campaign attribution. INDIAN CHALLENGES: Mobile network variability, shared devices (one GA4 'user' = 3-4 actual people), offline-to-online purchases (track via coupon codes, QR codes). Alternatives: Mixpanel/Amplitude (product analytics), Hotjar/Clarity (heatmaps/session recordings), Matomo (self-hosted)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "UTM PARAMETERS: utm_source, utm_medium, utm_campaign, utm_content, utm_term \u2014 critical for campaign attribution. INDIAN CHALLENGES: Mobile network variability, shared devices (one GA4 'user' = 3-4 actual people), offline-to-online purchases (track via coupon codes, QR codes). Alternatives: Mixpanel/Amplitude (product analytics), Hotjar/Clarity (heatmaps/session recordings), Matomo (self-hosted)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "759069d3-20b1-49ad-a20d-4354e1dc1f99",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "509c0959-53cc-43d6-a6b5-5a1c24d196c0",
+      "slide_number": 6,
+      "title": "Interactive: GA4 Hands-on Workshop",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Using Google's GA4 demo account, students explore reports, find top acquisition channels, identify highest-converting pages, and present 3 insights."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Using Google's GA4 demo account, students explore reports, find top acquisition channels, identify highest-converting pages, and present 3 insights."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Using Google's GA4 demo account, students explore reports, find top acquisition channels, identify highest-converting pages, and present 3 insights. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "8ad8645a-2555-43b5-b8ea-c4c500f870ea",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Hemann, C. & Burbary, K. (2018). Digital Marketing Analytics. Que Publishing."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Hemann, C. & Burbary, K. (2018). Digital Marketing Analytics. Que Publishing."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "a6e7a9a6-80d0-4fd2-8d3b-e11b43900edf",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO14.1: Configure Google Analytics 4 (GA4): set up property, data streams, events, conversions, and UTM para",
+            "LO14.2: Interpret GA4 reports: acquisition, engagement, monetisation, retention \u2014 drawing actionable insight",
+            "LO14.3: Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude \u2014 selecting based on"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Configure Google Analytics 4 (GA4): set up property, data streams, events, conversions, and UTM para",
+              "Interpret GA4 reports: acquisition, engagement, monetisation, retention \u2014 drawing actionable insight",
+              "Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude \u2014 selecting based on"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "abca6448-e004-4af7-aac0-3652adb2e4e9",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Conversion Rate Optimisation (CRO), A/B Testing, and Data-Driven Marketing. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Conversion Rate Optimisation (CRO), A/B Testing, and Data-Driven Marketing Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

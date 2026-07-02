@@ -1,0 +1,745 @@
+[
+  {
+    "lecture_id": "LEC_01",
+    "title": "Digital India — The Marketing Revolution",
+    "unit": 1,
+    "duration": 50,
+    "target_cos": [
+      "307M.1"
+    ],
+    "lo": [
+      {
+        "id": "LO1.1",
+        "statement": "Trace India's digital transformation from 2014 to present — Digital India, JAM Trinity, UPI, BharatNet, and the smartphone revolution — and explain how each reshaped the marketing landscape.",
+        "blooms": "understand"
+      },
+      {
+        "id": "LO1.2",
+        "statement": "Analyse the digital divide between urban and rural Maharashtra using real data: internet penetration, device usage, payment behaviour, and language preferences across Mumbai, Pune, Nashik, Aurangabad, and Marathwada villages.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO1.3",
+        "statement": "Compare a traditional business (kirana store, coaching class, local clinic) before and after adopting digital tools — website, Google listing, WhatsApp, UPI payments — in a tier-2 Maharashtra town.",
+        "blooms": "apply"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Digital Readiness Audit",
+        "desc": "Students pick a local business they know (family shop, neighbourhood clinic, coaching class) and audit its digital presence on a provided checklist: Google listing, WhatsApp usage, UPI acceptance, social media presence. Score out of 10 and suggest top 3 improvements.",
+        "duration": 15
+      }
+    ],
+    "content": "India's digital transformation is not a technology story — it is a marketing revolution that rewired how 1.4 billion people discover, evaluate, and purchase products.\n\nTHE PILLARS OF DIGITAL INDIA:\n\n1. DIGITAL INDIA PROGRAMME (2015): The government's flagship initiative to transform India into a digitally empowered society. Key components: BharatNet (optical fibre to 250,000+ gram panchayats), Common Service Centres (CSCs — digital access points in rural areas), DigiLocker (digital document storage — 150M+ users), and UMANG app (unified government services). For marketers, this created the infrastructure for rural digital reach.\n\n2. JAM TRINITY: Jan Dhan (bank accounts for the unbanked — 500M+ accounts opened), Aadhaar (biometric identity — 1.3B+ enrolled), Mobile (1.1B+ connections). This created the identity-payment-delivery stack that makes digital marketing actionable — you can now verify, target, and transact with customers who were invisible five years ago.\n\n3. UPI REVOLUTION (2016-present): India's Unified Payments Interface processes 12+ billion transactions monthly. For marketers, UPI eliminated the single biggest barrier to digital commerce — 'how do I pay online?' A vegetable vendor in Jalna now accepts UPI. A kirana store in Beed runs a loyalty programme tracked via payment history.\n\n4. SMARTPHONE DEMOCRATISATION: The average smartphone price in India fell below Rs. 10,000. Jio's Rs. 1,500 JioPhone brought internet to 100M+ first-time users. In Maharasthra's Marathwada region — Aurangabad, Jalna, Parbhani, Beed, Osmanabad, Latur, Nanded, Hingoli — smartphone penetration has crossed 45% even in rural areas.\n\nTHE MAHARASHTRA CONTEXT:\nMaharashtra is India's most urbanised state (45% urban population) but also home to vast rural and semi-urban markets. Marathwada, with its 8 districts and ~19 million people, represents the 'next wave' of digital consumers — aspirational, mobile-first, dominantly Marathi-speaking, and increasingly comfortable with digital transactions.\n\nA farmer in Osmanabad checking mandi prices on his phone. A women's SHG in Beed using WhatsApp to coordinate orders for handmade papads. A coaching class in Aurangabad running Facebook ads targeting parents within a 5km radius. A rural clinic in Parbhani using Google My Business to get discovered by patients searching 'doctor near me'. These are not edge cases — they are the mainstream of India's digital marketing story.\n\nTRADITIONAL vs. DIGITAL — THE NANDED KIRANA STORY:\nRaj General Stores in Nanded served 200 customers daily through walk-ins. In 2022, the owner's son created a Google My Business listing, joined local WhatsApp groups, and started accepting UPI. Within 6 months: customer base expanded from local 2km radius to 8km, 40% of orders now come via WhatsApp, total revenue up 35%. The owner didn't become 'digital' — he became discoverable.\n\nKEY TAKEAWAY: Digital marketing in India is not about competing with Amazon. It is about giving the local kirana store, the coaching class, the clinic, and the SHG the same discovery and engagement tools that large companies have — at near-zero cost.",
+    "readings": [
+      {
+        "citation": "Nilekani, N. & Shah, T. (2023). 'The Art of Bitfulness: Keeping Calm in the Digital World'. Penguin. Chapter on Digital Public Infrastructure.",
+        "type": "Reference"
+      },
+      {
+        "citation": "MeitY, Government of India. 'Digital India Programme — Impact Assessment Report 2023'.",
+        "type": "Government Report"
+      },
+      {
+        "citation": "Mint Street Research (2023). 'India's UPI Revolution: A Five-Year Retrospective'.",
+        "type": "Industry Report"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_02",
+    "title": "Understanding the Indian Digital Consumer",
+    "unit": 1,
+    "duration": 50,
+    "target_cos": [
+      "307M.1",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO2.1",
+        "statement": "Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), language (English vs. vernacular vs. Hinglish), income, device, and behaviour — with specific data for Maharashtra regions.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO2.2",
+        "statement": "Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp), evaluation (reviews, peer groups, influencer content), purchase (UPI, COD, EMI), and post-purchase (WhatsApp support, Google ratings).",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO2.3",
+        "statement": "Design a digital persona for a rural/semi-urban Maharashtra consumer — a farmer, a student, a homemaker, or a small shopkeeper — identifying their digital touchpoints, trust signals, and purchase triggers.",
+        "blooms": "create"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Persona Building Workshop",
+        "desc": "In groups of 3, build a detailed digital persona for one of: (a) a 35-year-old farmer in Jalna district, (b) a 22-year-old female student in Aurangabad, (c) a 45-year-old kirana store owner in Nanded. Map their digital day — which apps, what times, what languages, what triggers a purchase. Present in 3-minute pitches.",
+        "duration": 20
+      }
+    ],
+    "content": "India is not one market — it is a dozen markets, each with distinct digital behaviour. Understanding these segments is the foundation of effective digital marketing.\n\nCONSUMER SEGMENTS:\n\n1. THE METRO PROFESSIONAL (Mumbai, Pune, Thane): English-dominant, high disposable income, multi-device (phone + laptop + smart TV), heavy Instagram and LinkedIn use, comfortable with online transactions, influenced by global trends and premium positioning. Monthly digital transaction value: Rs. 25,000-50,000+.\n\n2. THE TIER-2 ASPIRANT (Aurangabad, Nashik, Kolhapur): Hinglish/Marathi-dominant, mobile-first (80%+ smartphone only), price-sensitive but brand-aware, heavy WhatsApp and YouTube use, growing comfort with UPI and COD, influenced by regional influencers and peer recommendations. Monthly digital transaction value: Rs. 5,000-15,000.\n\n3. THE RURAL ADOPTER (Marathwada villages — Parbhani, Beed, Osmanabad, Hingoli): Marathi-dominant, mobile-only (often a shared device), low data consumption, primarily WhatsApp and YouTube, cash-preferred but UPI adoption growing fast, influenced by village-level WhatsApp groups, local shopkeepers, and family. Monthly digital transaction value: Rs. 500-3,000.\n\nTHE INDIAN DIGITAL CONSUMER JOURNEY:\n\nDISCOVERY: 80% of Indian consumers start their purchase journey on Google or YouTube. But in rural Maharashtra, WhatsApp forwards and group recommendations are equally powerful discovery channels. A farmer learns about a new pesticide not from an ad, but from a WhatsApp video shared by another farmer in his mandal.\n\nEVALUATION: Indians trust people over brands — 12x more. YouTube reviews in Marathi, family WhatsApp group recommendations, and the local shopkeeper's advice carry more weight than celebrity endorsements. Google My Business ratings (4.0+ stars) are the new word-of-mouth.\n\nPURCHASE: UPI now accounts for 60%+ of digital transactions. But Cash on Delivery (COD) still dominates in tier-3/rural areas where trust in online payment is building. Smart marketers offer both.\n\nPOST-PURCHASE: WhatsApp is the default customer service channel in India. A coaching class sends study material via WhatsApp. A clinic sends appointment reminders. A kirana store takes repeat orders. Google ratings and reviews are the new 'customer feedback form'.\n\nTHE AURANGABAD PERSONA STUDY:\nPriya, 24, recently completed her MBA and works at a manufacturing unit in Waluj MIDC. She earns Rs. 35,000/month. Her digital day: wakes up, checks WhatsApp (family groups + office), scrolls Instagram (30 min during commute), uses Google for work research, watches YouTube in the evening (Marathi comedy + English business content), shops on Flipkart/Myntra (COD, Rs. 2,000-5,000/month), pays rent and bills via UPI. Her last purchase journey: saw a dress on an Instagram Reel by a Marathi influencer → searched on Myntra → checked reviews → shared screenshot on best-friend WhatsApp group → bought via COD. Key insight: peer validation via WhatsApp was the final trigger.",
+    "readings": [
+      {
+        "citation": "BCG + Google (2023). 'The Digital Future of India: Consumer Segmentation Report'.",
+        "type": "Industry Report"
+      },
+      {
+        "citation": "Kantar IMRB (2023). 'ICUBE: India's Annual Digital Adoption Report — State-wise Analysis'.",
+        "type": "Industry Data"
+      },
+      {
+        "citation": "Sachdev, A. (2022). 'Decoding the Indian Consumer: Digital Behaviour Post-Pandemic'. Penguin Business.",
+        "type": "Reference"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_03",
+    "title": "Local Search, Google My Business, and Vernacular SEO",
+    "unit": 1,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.1"
+    ],
+    "lo": [
+      {
+        "id": "LO3.1",
+        "statement": "Set up and optimise a Google Business Profile for a local Maharashtra business — clinic, coaching class, restaurant, or retail shop — including categories, attributes, photos, posts, Q&A, and review management.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO3.2",
+        "statement": "Conduct keyword research in Marathi and Hinglish for local search queries: 'Aurangabad madhe best dentist', 'Parbhani la tuition classes', 'Beed madhe ladies tailor' — identifying volume, competition, and intent.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO3.3",
+        "statement": "Evaluate the ranking factors that determine local pack visibility: proximity, relevance, prominence, reviews, and GBP completeness — using real Maharashtra business examples.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "GBP Hands-on Workshop",
+        "desc": "Each student creates or audits a real Google Business Profile for a local business they know. Checklist: category accuracy, photo count (minimum 10), review response rate, post frequency, Q&A completeness, Marathi description quality. Present findings with screenshots.",
+        "duration": 20
+      }
+    ],
+    "content": "When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want national results — they want the shop two streets away. Local search is the most undervalued digital marketing channel in India.\n\nWHY LOCAL SEARCH MATTERS IN INDIA:\n- 46% of all Google searches have local intent\n- 'Near me' searches have grown 500%+ in India since 2018\n- 76% of people who search for something nearby visit a business within 24 hours\n- 28% of those searches result in a purchase\n\nIn Maharashtra's smaller cities and towns, local search is often the ONLY digital marketing a business needs. A dentist in Aurangabad doesn't need Instagram ads — she needs to show up when someone searches 'dantache doctor Aurangabad'.\n\nGOOGLE BUSINESS PROFILE (GBP) — THE ESSENTIALS:\n\n1. CLAIM AND VERIFY: The first step. Many Maharashtra businesses already have an unclaimed GBP created by Google from Maps data. Claim it at business.google.com. Verification is typically by postcard (arrives in 12-14 days to Indian addresses) or phone.\n\n2. COMPLETE EVERY FIELD: Name (consistent with signage), category (primary + up to 9 secondary), address (pin-point accurate), phone (WhatsApp number preferred in India), website (can be a free Google Site if no website exists), hours (including lunch closures — common in smaller towns), attributes ('women-led', 'Marathi-speaking staff', 'wheelchair accessible').\n\n3. PHOTOS ARE THE NEW STOREFRONT: Businesses with 100+ photos get 520% more calls than the average. In India, photos of the actual shop interior, the owner, products, and happy customers build trust. For clinics — doctor's photo, waiting area, equipment. For restaurants — food photos (the most searched category), menu board, seating.\n\n4. REVIEWS — THE TRUST CURRENCY: A 0.1 star increase can drive 5-10% more conversions. In Maharashtra, customers read 3-5 reviews before deciding. Respond to every review — positive ('Dhanyavad! Aaplya feedback mule amhi aajun sudharna karto') and negative. Never argue publicly.\n\n5. POSTS AND UPDATES: Weekly posts (offers, events, new products) signal active management to Google's algorithm. A coaching class posting 'Admission Open for JEE Batch — Limited Seats' appears more relevant than a dormant listing.\n\n6. Q&A SECTION: Pre-populate common questions with answers: 'Kay UPI accepted ahe ka?' (Is UPI accepted?), 'Parking facility ahe ka?' (Is parking available?), 'Sunday la open ahe ka?'\n\nVERNACULAR SEO — THE MARATHI OPPORTUNITY:\n\nOnly 10% of Indians speak English. In Marathwada, 70%+ of the population primarily uses Marathi. But most businesses optimise their digital presence only in English — missing the majority of their potential customers.\n\nKEYWORD RESEARCH IN MARATHI:\n- Use Google Keyword Planner with location set to Maharashtra cities\n- Search for Marathi equivalents: 'doctor' → 'डॉक्टर', 'tuition' → 'शिकवणी', 'tailor' → 'शिंपी'\n- Include Hinglish: 'best clinic near me', 'coaching class nearby', 'ladies parlour Beed'\n- The Marathi script vs. transliterated Marathi: 'ज्वेलरी शॉप औरंगाबाद' and 'jewellery shop Aurangabad' are different searches with different competition\n\nLOCAL SEO RANKING FACTORS:\n\nGoogle's local algorithm (the 'Local Pack' — the 3 results shown on a map) uses three primary signals:\n1. RELEVANCE: How well does the GBP match the search? Category selection is critical — choosing 'Dentist' vs. 'Dental Clinic' determines which queries trigger your listing.\n2. DISTANCE: How far is the business from the searcher? You can't optimise for distance, but you can ensure your pin is precisely placed.\n3. PROMINENCE: How well-known is the business? This is where reviews, photos, posts, backlinks from local news sites, and citations (consistent NAP — Name, Address, Phone — across directories) matter.\n\nTHE AURANGABAD CLINIC CASE:\nDr. Patil's Skin Clinic in Aurangabad had zero digital presence. After claiming GBP, adding 25 photos, collecting 40 reviews (4.7 stars), and translating the description into Marathi, monthly profile views went from 0 to 1,200+, direction requests from 0 to 300/month, and new patient inquiries from Google increased 5x — all without spending a single rupee on ads.",
+    "readings": [
+      {
+        "citation": "Google. 'Google Business Profile Help Center — Optimise Your Profile'. support.google.com/business.",
+        "type": "Official Documentation"
+      },
+      {
+        "citation": "Clarke, A. (2023). 'SEO 2023'. Chapters on Local SEO and International SEO.",
+        "type": "Textbook"
+      },
+      {
+        "citation": "Google + KPMG (2024). 'Indian Languages — Defining India's Internet: Vernacular Search Trends'.",
+        "type": "Industry Report"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_04",
+    "title": "Vernacular Content Marketing and YouTube Strategy",
+    "unit": 2,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO4.1",
+        "statement": "Develop a vernacular content strategy for a Maharashtra MSME — selecting Marathi/Hinglish content types (blog, video, WhatsApp forward, Instagram Reel), topics, and distribution channels based on target audience language preference.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO4.2",
+        "statement": "Create a YouTube content plan for a local business: channel setup, video types (product demos, testimonials, how-to, behind-the-scenes), Marathi title/description/thumbnail best practices, and YouTube SEO for regional languages.",
+        "blooms": "create"
+      },
+      {
+        "id": "LO4.3",
+        "statement": "Analyse successful vernacular content creators in Maharashtra — Marathi YouTube channels (Bhadipa, Marathi recipe channels, local news), farmer YouTubers, and regional influencers — extracting strategies applicable to business marketing.",
+        "blooms": "analyze"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Vernacular Video Sprint",
+        "desc": "In pairs, script and storyboard a 60-second Marathi YouTube Short promoting a local business (choose from: Aurangabad Himroo weaver, Jalna orange farmer, Beed papad SHG, Parbhani coaching class). Record a draft on phone if comfortable. Focus: hook in first 3 seconds, clear CTA, Marathi captions.",
+        "duration": 20
+      }
+    ],
+    "content": "India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Maharashtra, Marathi content consumption on YouTube alone grew 170% between 2020-2024. If you're only creating content in English, you're invisible to the majority.\n\nTHE VERNACULAR CONTENT OPPORTUNITY:\n\n1. MASSIVE UNDERSERVED AUDIENCE: There are 83 million Marathi speakers in India. Yet Marathi-language business content is scarce compared to English. A Marathi video about 'GST registration for small business' has far less competition than the same in English — and reaches the exact audience that needs it.\n\n2. HIGHER ENGAGEMENT: Vernacular content consistently outperforms English content on engagement metrics in non-metro Maharashtra. A Marathi Facebook post gets 2-3x more comments and shares than an English post for the same business. People comment, share, and trust content in their mother tongue.\n\n3. THE WHATSAPP FACTOR: Marathi content spreads organically through WhatsApp groups — the primary distribution channel for tier-2/3 Maharashtra. A helpful Marathi video about 'Paani filtration plant setup' (water filtration setup) shared in a farmers' WhatsApp group reaches the exact target audience at zero distribution cost.\n\nVERNACULAR CONTENT TYPES FOR BUSINESS:\n\n- SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertiliser shop showing 'How to test soil pH at home' in Marathi.\n- HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: 'औरंगाबाद मध्ये GST रजिस्ट्रेशन कसे करावे — Step by Step Guide' (How to do GST registration in Aurangabad).\n- INFOGRAPHICS: Visual, shareable, language-agnostic. Crop cycle calendars, loan eligibility checklists, UPI safety tips — in Marathi text.\n- WHATSAPP BROADCASTS: Short Marathi messages with images. Weekly market price updates from a Jalna APMC trader to farmers.\n\nYOUTUBE STRATEGY FOR LOCAL BUSINESS:\n\nYouTube is India's second-largest search engine and the most-used social platform by reach (450M+ Indian users monthly). For Maharashtra businesses, it's an underutilised goldmine.\n\n1. CHANNEL SETUP: Name in Marathi + English (helps discovery in both scripts). About section: first 2 lines determine what shows in search — pack with keywords. Channel art: clean, professional, with contact info.\n\n2. VIDEO TYPES THAT WORK:\n- PRODUCT DEMOS: 'Himroo saree kaise banti hai — full process' (How Himroo sarees are made — full process). 10-15 minutes, close-up shots, Marathi narration.\n- CUSTOMER TESTIMONIALS: 3-5 minute talking-head videos. Real customers, real Marathi, real results. Most trusted format.\n- HOW-TO / EDUCATIONAL: 'Jalna orange sheti — complete guide for beginners'. Position yourself as the expert.\n- BEHIND THE SCENES: Factory tour, farm walk, workshop process. Humanises the brand. Builds trust.\n\n3. MARATHI YOUTUBE SEO:\n- Title: Include primary Marathi keyword + English transliteration. 'Himroo Saree Online Shopping Aurangabad — औरंगाबाद हिमरू साडी ऑनलाइन'\n- Description: First 2-3 lines in Marathi (these show in search preview). Include phone/WhatsApp number.\n- Tags: Mix of Marathi, English, and Hinglish keywords.\n- Thumbnails: Marathi text on thumbnail (large, bold, 2-3 words max). Face close-ups with expressions work best.\n- Captions: Add Marathi captions. 70% of Indian viewers watch with sound off in public.\n\nSUCCESSFUL MARATHI CONTENT CREATORS:\n- BHADIPA: Marathi comedy/sketch channel (4M+ subscribers). The lesson: relatable, culturally rooted content wins.\n- Marathi recipe channels (MadhurasRecipe, 2M+): The lesson: niche content in vernacular dominates. English recipe channels have far more competition.\n- Farmer YouTubers: 'Shetkari Bhatkanti' (Maharashtra farmer travel vlogs), 'Agri Doctor' (farming tips in Marathi). The lesson: expert content in vernacular reaches audiences that English content can never touch.\n\nTHE PURNA (PARBHANI) STORY:\nA small organic fertiliser manufacturer in Purna, Parbhani district, started a YouTube channel posting 10-minute Marathi videos about organic farming techniques. In 14 months: 42,000 subscribers, 2.1M total views, and — critically — walk-in orders from farmers across 6 districts who discovered them via YouTube search. Total spend on the channel: Rs. 0 (shot on a Rs. 12,000 smartphone). The content itself became the marketing.",
+    "readings": [
+      {
+        "citation": "Google + KPMG (2024). 'Indian Languages — Defining India's Internet: Content Creation Trends'.",
+        "type": "Industry Report"
+      },
+      {
+        "citation": "Bhargava, R. (2022). 'Content Marketing in Vernacular India'. Notion Press.",
+        "type": "Reference"
+      },
+      {
+        "citation": "YouTube Creator Academy. 'Grow Your Channel — Regional Language Strategy'.",
+        "type": "Official Guide"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_05",
+    "title": "WhatsApp Business Masterclass",
+    "unit": 2,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO5.1",
+        "statement": "Set up and configure a WhatsApp Business account for a Maharashtra SME: catalogue, product listings, quick replies, labels, away messages, and greeting message — with Marathi language templates.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO5.2",
+        "statement": "Design a WhatsApp marketing funnel: broadcast lists, status updates, catalogue sharing, click-to-WhatsApp ads, and customer support flows — with compliance to WhatsApp Commerce Policy and Indian spam regulations.",
+        "blooms": "create"
+      },
+      {
+        "id": "LO5.3",
+        "statement": "Calculate ROI for a WhatsApp-first marketing strategy by comparing acquisition costs, response rates, and conversion metrics against traditional channels (print, hoardings, SMS) for a local business in Maharashtra.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "WhatsApp Catalog Build",
+        "desc": "Each student creates a WhatsApp Business catalog for a hypothetical local business. Must include: 8+ products with prices in INR, Marathi descriptions, product codes, working quick replies for 5 common questions, and a broadcast message draft for a festive offer (Diwali/Ganesh Chaturthi). Peer review for completeness and compliance.",
+        "duration": 20
+      }
+    ],
+    "content": "WhatsApp is not just a messaging app in India — it is the country's operating system for commerce. With 500M+ Indian users, it is where businesses and customers already are. The question is not 'should I use WhatsApp for marketing?' — it is 'how do I use it without being spammy?'\n\nWHY WHATSAPP FOR INDIAN BUSINESS:\n\n1. ZERO DISCOVERY COST: Your customer already has WhatsApp on their phone. No app to download, no account to create. The friction is zero.\n\n2. 98% OPEN RATE: WhatsApp messages have dramatically higher open rates than email (18-25%) or SMS. A broadcast message to 100 customers will be seen by ~98 of them within 5 minutes.\n\n3. TRUST BUILT-IN: Messages come from a known contact, not an anonymous ad. In Maharashtra's tier-2/3 towns where trust is the primary purchase driver, a WhatsApp message from the local shopkeeper carries more weight than a Google ad.\n\n4. END-TO-END COMMERCE: Product discovery (catalogue), inquiry (chat), negotiation (voice note), payment (UPI integration), delivery confirmation (photo), and repeat order (broadcast) — all on one platform.\n\nWHATSAPP BUSINESS APP vs. API:\n- WhatsApp Business App: Free. For small businesses (single user). Features: business profile, catalogue (500 products), quick replies, labels, greeting/away messages, broadcast lists (256 contacts max per list). Ideal for: kirana stores, clinics, coaching classes, individual service providers, SHGs.\n- WhatsApp Business API: Paid. For medium/large businesses. Features: multi-agent support, chatbot integration, template messages, CRM integration, 100,000+ broadcasts. Ideal for: retail chains, e-commerce, banks, large coaching institutes.\n\nSETTING UP THE BUSINESS PROFILE:\n1. Download WhatsApp Business (separate app — can run alongside regular WhatsApp with a different number)\n2. Business name (consistent with signage/GBP), category (important for discovery), description in Marathi + English, address with pin, business hours, email, website link\n3. Catalogue: Add products/services with photo, name (Marathi + English), price, description, product code/link\n4. Quick Replies: Pre-save answers to common questions — '/price' → 'Aamcha price list: Product A — Rs. 500, Product B — Rs. 800. UPI accepted.' (in Marathi)\n5. Labels: Organise conversations — 'New Customer', 'Regular', 'Bulk Order', 'Payment Pending'\n6. Greeting/Away messages: Auto-responders for first contact and after-hours\n\nTHE WHATSAPP MARKETING FUNNEL:\n\nACQUISITION: How do customers find you on WhatsApp?\n- Click-to-WhatsApp ads (Facebook/Instagram): Ad → tap → WhatsApp chat opens. Cost per lead: Rs. 15-40 in Maharashtra.\n- WhatsApp link on Google Business Profile, website, Instagram bio, visiting card\n- QR code at physical shop: 'Scan to chat with us'\n- Existing customer WhatsApp groups: asked to share with friends\n\nENGAGEMENT: Once they message you...\n- Quick reply within 5 minutes (expectation in India is near-instant)\n- Share catalogue link for browsing\n- Use voice notes for complex explanations (personal touch that Indian customers appreciate)\n- Labels for follow-up management\n\nCONVERSION:\n- Share product photos/videos directly in chat\n- Offer WhatsApp-exclusive discounts: 'WhatsApp var order kelyavar 10% sut' (10% off on WhatsApp orders)\n- UPI payment link or QR code directly in chat\n- Order confirmation with delivery timeline\n\nRETENTION:\n- Broadcast lists: Send weekly offers, new arrivals, festive greetings (Diwali, Ganesh Chaturthi, Gudhi Padwa, Makar Sankranti in Maharashtra)\n- Status updates (24-hour stories): Behind-the-scenes, customer testimonials, daily specials\n- Birthday/anniversary greetings to regular customers (personalised, builds loyalty)\n\nCOMPLIANCE AND ETHICS:\n- WhatsApp Commerce Policy: Certain products are prohibited (tobacco, weapons, adult content, prescription drugs)\n- Spam regulations: Unsolicited bulk messaging violates WhatsApp terms and can get your number banned. Always get opt-in before adding to broadcast lists.\n- TRAI regulations (India): Commercial communication must have opt-out mechanism. The WhatsApp 'block' feature serves this.\n- Transparency: Business account shows 'Business Account' label — customers know they're talking to a business, not an individual.\n\nTHE JALNA SWEETS CASE:\nShree Ganesh Sweets in Jalna started using WhatsApp Business during Diwali 2023. Actions taken: (1) Created catalogue with 25 products (photos, Marathi names, kg prices), (2) Added 'Click to WhatsApp' button on Facebook page, (3) Broadcast Diwali catalogue to 180 existing customers, (4) Used status updates daily showing fresh preparations. Results: Diwali orders increased 3.2x over previous year, 70% of orders placed via WhatsApp (vs. walk-in previously), average order value up 40% (customers browsed catalogue and ordered more variety), Rs. 0 marketing spend. Key lesson: WhatsApp didn't cannibalise walk-in business — it expanded the catchment area from 2km to 15km.\n\nCOST COMPARISON — WHATSAPP vs. TRADITIONAL:\n| Channel | Reach 1,000 people | Response Rate | Cost |\n| WhatsApp Broadcast | Free (256 per list) | 70-80% read | Rs. 0 |\n| SMS | Rs. 0.12-0.25/msg | 5-10% | Rs. 120-250 |\n| Newspaper Insert (Jalna) | ~10,000 | ~1-2% | Rs. 3,000-5,000 |\n| Hoarding (Aurangabad) | ~50,000/day | <0.1% | Rs. 15,000-30,000/month |\n\nFor a small local business in Maharashtra, WhatsApp Business is the highest-ROI marketing channel available — full stop.",
+    "readings": [
+      {
+        "citation": "WhatsApp. 'WhatsApp Business — Getting Started Guide'. business.whatsapp.com.",
+        "type": "Official Documentation"
+      },
+      {
+        "citation": "Singh, A. (2023). 'WhatsApp Commerce: How Indian Businesses Are Selling on Chat'. Inc42.",
+        "type": "Industry Analysis"
+      },
+      {
+        "citation": "Meta for Business. 'Click to WhatsApp Ads — Best Practices for India'.",
+        "type": "Official Guide"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_06",
+    "title": "SEO: On-page, Off-page, Technical SEO, and Content Curation",
+    "unit": 2,
+    "duration": 50,
+    "target_cos": [
+      "307M.2"
+    ],
+    "lo": [
+      {
+        "id": "LO6.1",
+        "statement": "Apply on-page SEO: keywords, meta tags, header structure, internal linking, image alt-text, and schema markup for an Indian content website.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO6.2",
+        "statement": "Explain off-page SEO: backlink building, digital PR, guest posting, and local SEO — with emphasis on earning links from Indian domains (.in).",
+        "blooms": "understand"
+      },
+      {
+        "id": "LO6.3",
+        "statement": "Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.txt, canonical tags, and structured data.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO6.4",
+        "statement": "Differentiate content creation from content curation, and build a curation strategy that positions the brand as an industry thought leader.",
+        "blooms": "analyze"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "SEO Audit Practical",
+        "desc": "Students audit a staging website: meta tags, heading hierarchy, broken links, page speed. Produce a prioritised fix list.",
+        "duration": 20
+      }
+    ],
+    "content": "SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE — Keyword research (include vernacular/Hinglish: 'best phone under 15000', 'Diwali offers'), title tags, meta descriptions, header hierarchy (H1→H2→H3), image alt-text, and schema markup for rich snippets. 2. OFF-PAGE — Backlinks from Times of India/YourStory > 100 low-quality links. Digital PR through data-driven stories (Razorpay's 'Era of Rising Retail'). Guest posting on Inc42, YourStory. Local SEO via Google My Business. 3. TECHNICAL — XML sitemap, robots.txt, HTTPS, canonical tags, mobile-first, Core Web Vitals. CONTENT CURATION: Finding, organising, and sharing existing content with added commentary. Social Samosa built its following through curation.",
+    "readings": [
+      {
+        "citation": "Clarke, A. (2023). SEO 2023: Learn Search Engine Optimization.",
+        "type": "Textbook"
+      },
+      {
+        "citation": "Google Search Central. 'SEO Starter Guide'.",
+        "type": "Official Documentation"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_07",
+    "title": "Social Media Platforms: Facebook, Instagram, LinkedIn, Twitter/X, YouTube, TikTok Alternatives",
+    "unit": 3,
+    "duration": 50,
+    "target_cos": [
+      "307M.1",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO7.1",
+        "statement": "Compare six major social media platforms on audience demographics, content formats, engagement patterns, and advertising capabilities — with India-specific user data.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO7.2",
+        "statement": "Select optimal platform mix for different Indian business types: D2C brand, B2B SaaS, local restaurant, NGO — justifying with audience-platform fit.",
+        "blooms": "apply"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Platform Selection Matrix",
+        "desc": "Teams build a platform priority matrix for a case-study business, scoring each platform on audience fit, content capability, and expected ROI.",
+        "duration": 15
+      }
+    ],
+    "content": "India's social media landscape: FACEBOOK (340M+) — tier-2/3 backbone, strong for Groups and hyperlocal ads. INSTAGRAM (300M+) — visual-first, 18-34 cohort, Reels dominant; Sugar Cosmetics built Rs. 500Cr+ business here. YOUTUBE (450M+) — cross-generational, long-form, vernacular content dominates. LINKEDIN (110M+) — B2B goldmine, high engagement rates. TWITTER/X (30M+) — real-time conversation; Zomato turned customer service into viral moments. POST-TIKTOK ALTERNATIVES (Moj, Josh, Chingari, 200M+ users) — vernacular short-form for tier-2/3 India. Principle: Don't be everywhere. Be where your audience is.",
+    "readings": [
+      {
+        "citation": "Barker, M. et al. (2017). Social Media Marketing: A Strategic Approach. Cengage.",
+        "type": "Textbook"
+      },
+      {
+        "citation": "Datareportal (2024). 'Digital 2024: India' — platform statistics.",
+        "type": "Industry Data"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_08",
+    "title": "Social Media Strategy and Creating Engaging Content",
+    "unit": 3,
+    "duration": 50,
+    "target_cos": [
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO8.1",
+        "statement": "Design a 30-day social media content calendar balancing content pillars (educational, entertaining, promotional, community) across platforms for an Indian brand.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO8.2",
+        "statement": "Create platform-native content: Instagram Reel, LinkedIn carousel, Twitter thread, YouTube Short — all for the same campaign.",
+        "blooms": "create"
+      },
+      {
+        "id": "LO8.3",
+        "statement": "Analyse why Indian campaigns went viral: Fevicol's 'Todo Nahi Jodo', Surf Excel's 'Daag Acche Hain', CRED ads — deconstructing cultural resonance and emotional hooks.",
+        "blooms": "analyze"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Content Calendar Sprint",
+        "desc": "Teams draft a one-week content calendar (3 posts per platform, 2 platforms) for a real Indian brand. Pitch to class.",
+        "duration": 20
+      }
+    ],
+    "content": "Content strategy framework: Define 3-5 content pillars, plan 2-4 weeks ahead, map to cultural moments (Diwali, Holi, Eid — engagement peaks). The 70-20-10 rule: 70% established formats, 20% iterations, 10% experimental. PLATFORM-NATIVE CREATION: Reels need hook in 1.5 seconds + trending audio + on-screen captions. LinkedIn carousels: 'X lessons from Y', data-driven insights. Twitter threads: strong opening tweet, 5-10 tweets building argument. YouTube Shorts: quick tips, behind-the-scenes. WHAT GOES VIRAL IN INDIA: Emotional resonance (Surf Excel Ramzan ad), humour + self-awareness (CRED), cultural timing (Fevicol festive ads), local language, nostalgia (Paper Boat).",
+    "readings": [
+      {
+        "citation": "McDonald, J. (2023). Social Media Marketing Workbook.",
+        "type": "Workbook"
+      },
+      {
+        "citation": "afaqs! + Social Samosa — Top Indian social media campaign case studies.",
+        "type": "Case Study Collection"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_09",
+    "title": "Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads",
+    "unit": 3,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO9.1",
+        "statement": "Configure a Meta Ads campaign: objective selection, audience targeting (demographic, interest, lookalike, retargeting), budget setting, and ad creative specs.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO9.2",
+        "statement": "Compare Meta Ads Manager vs. LinkedIn Campaign Manager — when to use which, Indian cost benchmarks (CPC, CPM), and audience quality differences.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO9.3",
+        "statement": "Calculate ROAS and optimise a paid social campaign using A/B testing of creatives, audiences, and placements — with Indian benchmark data.",
+        "blooms": "apply"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Ads Manager Simulation",
+        "desc": "In Meta Ads Manager sandbox, students set up a mock campaign for an Indian D2C brand — audience, budget, creatives, KPIs.",
+        "duration": 20
+      }
+    ],
+    "content": "META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audience targeting: Core (location, demographics, interests), Custom (retargeting via Pixel), Lookalike (1-5% similarity to best customers). Indian cost benchmarks: CPC Rs. 8-25 (fashion/beauty), CPM Rs. 150-400, CPA Rs. 200-600 (D2C). Carousel ads outperform single-image by 30-50%. LINKEDIN ADS: CPC Rs. 200-500, higher quality B2B audience. Sponsored Content for thought leadership, Message Ads for high-ticket outreach, Lead Gen Forms. The 3-3-3 Testing Rule: 3 creatives × 3 audiences × 3 days, then scale winners.",
+    "readings": [
+      {
+        "citation": "Meta for Business. 'Facebook Ads Guide'. business.facebook.com.",
+        "type": "Official Documentation"
+      },
+      {
+        "citation": "Social Beat + Meta (2024). 'India Digital Advertising Benchmark Report'.",
+        "type": "Industry Report"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_10",
+    "title": "Influencer Marketing and Social Media Analytics & ROI",
+    "unit": 3,
+    "duration": 50,
+    "target_cos": [
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO10.1",
+        "statement": "Design an influencer campaign: identify tiers (nano, micro, macro, celebrity), evaluate authenticity, negotiate deliverables, and measure ROI for an Indian brand.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO10.2",
+        "statement": "Analyze social media analytics: platform-native insights and third-party tools to compute engagement rate, reach, impressions, and sentiment.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO10.3",
+        "statement": "Evaluate ethics in Indian influencer marketing: ASCI disclosure guidelines, fake follower detection, and regulatory scrutiny on finfluencers and health influencers.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Influencer Selection Exercise",
+        "desc": "Given a brand brief and Rs. 5 lakh budget, students select 5 influencers across tiers, justify choices with data, and draft measurement framework.",
+        "duration": 20
+      }
+    ],
+    "content": "India's influencer industry crossed Rs. 2,500 crore in 2024 (25% CAGR). TIERS: Nano (1K-10K, Rs. 1K-5K/post, most authentic, 5-15% engagement). Micro (10K-100K, Rs. 5K-25K/post, niche expertise). Macro (100K-1M, Rs. 25K-2L/post, professional quality). Celebrity (1M+, Rs. 5L-2Cr+/post, mass awareness). Mamaearth's 10,000+ micro-influencer program drove Rs. 500Cr+ revenue. SOCIAL ROI METRICS: Engagement Rate = (Engagements/Impressions) × 100. Social ROI = (Revenue from Social - Cost) / Cost × 100. Tools: Meta Business Suite, Hootsuite, Qoruz. ASCI mandates #ad/#sponsored disclosure. Finfluencers face SEBI regulation.",
+    "readings": [
+      {
+        "citation": "Influencer Marketing Hub (2024). 'State of Influencer Marketing in India'.",
+        "type": "Industry Report"
+      },
+      {
+        "citation": "ASCI. 'Guidelines for Influencer Advertising in Digital Media'. ascionline.org.",
+        "type": "Regulatory Framework"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_11",
+    "title": "Paid Search (Google Ads), Keyword Research, and Campaign Management",
+    "unit": 4,
+    "duration": 50,
+    "target_cos": [
+      "307M.2"
+    ],
+    "lo": [
+      {
+        "id": "LO11.1",
+        "statement": "Set up a Google Search campaign: define campaign structure, select match types, set bids, and write ad copy — with Indian market examples.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO11.2",
+        "statement": "Conduct keyword research using Google Keyword Planner — identifying commercial-intent keywords, Hinglish/vernacular terms, and competitor keywords.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO11.3",
+        "statement": "Compute Quality Score, Ad Rank, and actual CPC — explaining how Google's auction determines ad position and cost.",
+        "blooms": "apply"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Google Ads Campaign Build",
+        "desc": "Students build a mock search campaign for 'Online MBA Programme in India' — keywords, ad groups, ad copy, budget.",
+        "duration": 20
+      }
+    ],
+    "content": "SEM captures demand at the moment of intent. Google Ads campaign structure: Campaign → Ad Groups → Keywords + Ads. KEYWORD TYPES: Brand, Generic, Long-tail (best phone under 2000 for running India 2025), Competitor, Vernacular/Hinglish (accha wala earphone). Match types: Broad, Phrase, Exact. THE AUCTION: Ad Rank = Bid × Quality Score. Quality Score based on expected CTR, ad relevance, landing page experience. Actual CPC = (competitor's Ad Rank / your QS) + Rs. 0.01. Indian CPC benchmarks: Education Rs. 30-80, E-commerce Rs. 8-30, Insurance Rs. 80-250. Negative keywords, ad extensions (+10-15% CTR), geotargeting, ad scheduling, device adjustments.",
+    "readings": [
+      {
+        "citation": "McDonald, J. (2023). Google Ads (AdWords) Workbook.",
+        "type": "Workbook"
+      },
+      {
+        "citation": "Google Ads Help Center. support.google.com/google-ads.",
+        "type": "Official Documentation"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_12",
+    "title": "Ad Copywriting for Search Ads and Optimising Campaign Performance",
+    "unit": 4,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO12.1",
+        "statement": "Write high-performing RSA ad copy: headlines (15 max), descriptions (4 max), including keywords, benefits, and CTAs — for Indian consumer segments.",
+        "blooms": "create"
+      },
+      {
+        "id": "LO12.2",
+        "statement": "Optimise campaign performance: interpret CTR, conversion rate, CPA, impression share, and Quality Score to make data-driven budget decisions.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO12.3",
+        "statement": "Apply A/B testing to search ads — testing headlines, descriptions, CTAs, and landing pages — with statistical significance thresholds.",
+        "blooms": "apply"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Ad Copy Workshop",
+        "desc": "Write 3 RSA variations for 'Ayurvedic skincare products online India'. Peer review for keyword inclusion, differentiation, and CTA strength.",
+        "duration": 15
+      }
+    ],
+    "content": "Responsive Search Ads (RSAs): 15 headlines (30 chars each), 4 descriptions (90 chars each). AIDA for search: Attention (keyword in headline), Interest (USP), Desire (benefits + social proof), Action (clear CTA). INDIAN CONSUMER PSYCHOLOGY: Price sensitivity (mention EMI options), trust signals (ISI Certified, COD Available), family orientation, festival hooks (Diwali/Holi 2-5x conversion lift), Hinglish ('Best phone under 15000? Yahaan dekho!'). OPTIMISATION: Monitor CTR (<1%=poor, 3-5%=good), Conversion Rate (2-5%), CPA vs. Target CPA, Quality Score (<5=fix, 7+=healthy), Impression Share. Pause zero-conversion keywords after 50+ clicks. Add negative keywords weekly. A/B test one variable at a time, minimum 100 clicks, 95% confidence.",
+    "readings": [
+      {
+        "citation": "Google Ads. 'About Responsive Search Ads'.",
+        "type": "Official Documentation"
+      },
+      {
+        "citation": "WordStream (2024). 'Google Ads Benchmarks for 20 Industries'.",
+        "type": "Industry Data"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_13",
+    "title": "Email Marketing Campaigns, Automation, List Building, and Performance Analysis",
+    "unit": 4,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO13.1",
+        "statement": "Design email campaigns: welcome sequence, promotional broadcast, abandoned cart recovery, and re-engagement flow — using Indian e-commerce journey stages.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO13.2",
+        "statement": "Build and segment email lists using lead magnets, progressive profiling, and behavioural triggers — compliant with India's DPDP Act 2023 and GDPR.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO13.3",
+        "statement": "Analyse email performance: open rate, CTR, conversion rate, bounce rate, unsubscribe rate, deliverability — with Indian industry benchmarks.",
+        "blooms": "analyze"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Email Sequence Design",
+        "desc": "Draft a 5-email welcome sequence for an Indian online learning platform. Include subject lines, preview text, body outline, CTA.",
+        "duration": 20
+      }
+    ],
+    "content": "Email has the highest ROI (Rs. 3,600 for every Rs. 100 spent). TYPES: Welcome sequence (50-70% open rates), Promotional broadcasts (segmented for Big Billion Days), Abandoned cart (3-email sequence: reminder → social proof → urgency, 70%+ abandonment rate in India), Post-purchase (Amazon's cross-sell emails drive 15-20% repeats), Re-engagement, Transactional (80%+ open rates). LIST BUILDING: Lead magnets, progressive profiling, DPDP Act 2023 compliance (explicit consent, easy opt-out). INDIAN BENCHMARKS: Open rate 18-25% (B2C), CTR 2-5%, CTOR 10-20%, Conversion 1-3%, Bounce <2%, Unsubscribe <0.5%, Spam <0.1%. Tools: Zoho Campaigns (Indian, DPDP-compliant), Mailchimp, Klaviyo. Mobile-first design (60%+ opens on mobile).",
+    "readings": [
+      {
+        "citation": "White, C.S. (2018). Email Marketing Rules.",
+        "type": "Textbook"
+      },
+      {
+        "citation": "MeitY, GoI. 'DPDP Act 2023 — Compliance Guide for Digital Marketers'.",
+        "type": "Regulatory Framework"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_14",
+    "title": "Google Analytics, Web Analytics Tools, and Campaign Tracking",
+    "unit": 5,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO14.1",
+        "statement": "Configure Google Analytics 4 (GA4): set up property, data streams, events, conversions, and UTM parameters — for an Indian e-commerce website.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO14.2",
+        "statement": "Interpret GA4 reports: acquisition, engagement, monetisation, retention — drawing actionable insights for campaign optimisation.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO14.3",
+        "statement": "Compare analytics platforms: GA4 vs. Adobe Analytics vs. Mixpanel vs. Amplitude — selecting based on business type and budget in Indian context.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "GA4 Hands-on Workshop",
+        "desc": "Using Google's GA4 demo account, students explore reports, find top acquisition channels, identify highest-converting pages, and present 3 insights.",
+        "duration": 20
+      }
+    ],
+    "content": "GA4 represents a shift from session-based to event-based measurement. KEY REPORTS: Acquisition (where users come from — WhatsApp often appears under Direct), Engagement (pages, events, conversions), Monetisation (e-commerce funnel), Retention (cohort analysis), Demographics (metro vs. tier-2 city behaviour differences), Tech (75/25 mobile/desktop split). UTM PARAMETERS: utm_source, utm_medium, utm_campaign, utm_content, utm_term — critical for campaign attribution. INDIAN CHALLENGES: Mobile network variability, shared devices (one GA4 'user' = 3-4 actual people), offline-to-online purchases (track via coupon codes, QR codes). Alternatives: Mixpanel/Amplitude (product analytics), Hotjar/Clarity (heatmaps/session recordings), Matomo (self-hosted).",
+    "readings": [
+      {
+        "citation": "Hemann, C. & Burbary, K. (2018). Digital Marketing Analytics. Que Publishing.",
+        "type": "Textbook"
+      },
+      {
+        "citation": "Google Analytics. 'GA4 Help Center'. support.google.com/analytics.",
+        "type": "Official Documentation"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_15",
+    "title": "Conversion Rate Optimisation (CRO), A/B Testing, and Data-Driven Marketing",
+    "unit": 5,
+    "duration": 50,
+    "target_cos": [
+      "307M.2",
+      "307M.3"
+    ],
+    "lo": [
+      {
+        "id": "LO15.1",
+        "statement": "Apply the CRO framework: identify bottlenecks via funnel analysis, formulate hypotheses, design A/B and multivariate tests — for an Indian e-commerce checkout.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO15.2",
+        "statement": "Design statistically valid A/B tests: calculate sample size, set 95% confidence, determine duration, and avoid peeking/multiple-variant pitfalls.",
+        "blooms": "apply"
+      },
+      {
+        "id": "LO15.3",
+        "statement": "Evaluate data-driven marketing maturity in Indian organisations — tools, culture, skill gaps, and the role of CDPs in unifying data silos.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "CRO Hypothesis Workshop",
+        "desc": "Given a mock product page with analytics, students diagnose conversion blockers, formulate 5 CRO hypotheses, prioritise using PIE framework.",
+        "duration": 20
+      }
+    ],
+    "content": "CRO increases the percentage of visitors who convert. PROCESS: Research (quantitative analytics + qualitative surveys), Hypothesis formulation ('Because we observed X, we believe Y will result in Z'), Prioritisation (PIE: Potential × Importance × Ease). A/B TESTING: 50/50 split, one variable at a time, 95% confidence, minimum 2 business cycles, never peek. Indian case: Flipkart's checkout optimisation (save card + pre-fill addresses) reduced checkout from 90s to 40s, improving mobile conversion 11%. DATA-DRIVEN MARKETING MATURITY: Nascent (SMEs, Excel-based), Developing (startups, GA + CRM), Advanced (enterprises, CDP + predictive models). Indian skill gap: 1.5M needed, <400K available (NASSCOM 2023). Tools: VWO (Indian-founded, global CRO leader).",
+    "readings": [
+      {
+        "citation": "Kohavi, R. et al. 'Online Controlled Experiments at Large Scale'.",
+        "type": "Academic Reference"
+      },
+      {
+        "citation": "NASSCOM (2023). 'India Data Science & Analytics Talent Report'.",
+        "type": "Industry Report"
+      }
+    ]
+  },
+  {
+    "lecture_id": "LEC_16",
+    "title": "Future Trends: AI, Machine Learning, Voice Search, and Video Marketing",
+    "unit": 5,
+    "duration": 50,
+    "target_cos": [
+      "307M.4"
+    ],
+    "lo": [
+      {
+        "id": "LO16.1",
+        "statement": "Evaluate AI/ML impact on marketing: generative AI for content, predictive analytics, programmatic ad buying, and AI-driven personalisation — with Indian examples.",
+        "blooms": "evaluate"
+      },
+      {
+        "id": "LO16.2",
+        "statement": "Assess voice search growth in India (45%+ by 2027, vernacular-driven) and implications for SEO, content strategy, and e-commerce.",
+        "blooms": "evaluate"
+      },
+      {
+        "id": "LO16.3",
+        "statement": "Analyse the video marketing revolution: short-form dominance, live commerce ($5B Indian market by 2025), shoppable video, and interactive content.",
+        "blooms": "analyze"
+      },
+      {
+        "id": "LO16.4",
+        "statement": "Forecast India's digital marketing landscape 2025-2030: regulation, consolidation, the Bharat user, and ethical responsibilities in an AI-augmented world.",
+        "blooms": "evaluate"
+      }
+    ],
+    "active_learning": [
+      {
+        "type": "Future-Ready Strategy Pitch",
+        "desc": "Teams pick an Indian brand, pitch a 2027 digital strategy incorporating AI, voice, and video trends — specific tools, budget, metrics. 5-min presentations.",
+        "duration": 25
+      }
+    ],
+    "content": "AI is a present reality, not future. GENERATIVE AI: Indian D2C brands use ChatGPT/Jasper for product descriptions at scale. PREDICTIVE ANALYTICS: Zomato analyses 100M+ orders/month for personalised recommendations. PROGRAMMATIC: 40%+ of Indian digital ad spend. AI PERSONALISATION: Amazon India drives 35% revenue from recommendations. VOICE SEARCH: India is ground zero — 22 languages, 45%+ voice queries by 2027. Vernacular voice: farmers asking about crop prices in Marathi. VIDEO: Live commerce projected $5B by 2025. Shoppable video collapses 'see ad to buy' into one tap. THE BHARAT USER: 70% of next 300M internet users from rural India, non-English. ETHICS: DPDP Act is just the start. In an AI-saturated world, authenticity is the most scarce resource — fewer, better messages; honest claims; genuine value.",
+    "readings": [
+      {
+        "citation": "Kotler, P. et al. (2021). Marketing 5.0: Technology for Humanity. Wiley.",
+        "type": "Reference"
+      },
+      {
+        "citation": "BCG + Snapchat (2024). 'The Future of Video Commerce in India'.",
+        "type": "Industry Report"
+      },
+      {
+        "citation": "NITI Aayog. 'National Strategy for AI — #AIforAll'.",
+        "type": "Policy Document"
+      }
+    ]
+  }
+]

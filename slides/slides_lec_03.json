@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "ebf67eab-3bdb-436d-824d-d9f70c58091e",
+  "lecture_uuid": "b648ebbb-d697-4c74-bcc7-7152f70c0a00",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 16,
+    "total_duration_seconds": 2910,
+    "interactive_slide_indices": [
+      13,
+      15
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "f9615cdd-0728-4571-a40a-c0a003b5d3df",
+      "slide_number": 1,
+      "title": "Local Search, Google My Business, and Vernacular SEO",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Local Search, Google My Business, and Vernacular SEO"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want nation"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Local Search, Google My Business, and Vernacular SEO"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want nation"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to Local Search, Google My Business, and Vernacular SEO. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "b5e54df0-6971-4104-8d30-8788a16f13d2",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO3.1: Set up and optimise a Google Business Profile for a local Maharashtra business \u2014",
+            "LO3.2: Conduct keyword research in Marathi and Hinglish for local search queries: 'Aura",
+            "LO3.3: Evaluate the ranking factors that determine local pack visibility: proximity, re"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Set up and optimise a Google Business Profile for a local Maharashtra business \u2014",
+              "Conduct keyword research in Marathi and Hinglish for local search queries: 'Aura",
+              "Evaluate the ranking factors that determine local pack visibility: proximity, re"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "4167e4d3-10b3-4533-85ea-e7d5faccacc3",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want national results \u2014 they want the shop two streets away. Local search is the most undervalued digital marketing channel in India."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want national results \u2014 they want the shop two streets away. Local search is the most undervalued digital marketing channel in India."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "fccbefb2-27cf-4b64-9277-fa8e65b27b3f",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "WHY LOCAL SEARCH MATTERS IN INDIA:\n- 46% of all Google searches have local intent\n- 'Near me' searches have grown 500%+ in India since 2018\n- 76% of people who search for something nearby visit a business within 24 hours\n- 28% of those searches result in a purchase"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "WHY LOCAL SEARCH MATTERS IN INDIA:\n- 46% of all Google searches have local intent\n- 'Near me' searches have grown 500%+ in India since 2018\n- 76% of people who search for something nearby visit a business within 24 hours\n- 28% of those searches result in a purchase"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "0c72876c-2f29-453a-8b64-e089961e95fc",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "In Maharashtra's smaller cities and towns, local search is often the ONLY digital marketing a business needs. A dentist in Aurangabad doesn't need Instagram ads \u2014 she needs to show up when someone searches 'dantache doctor Aurangabad'."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "In Maharashtra's smaller cities and towns, local search is often the ONLY digital marketing a business needs. A dentist in Aurangabad doesn't need Instagram ads \u2014 she needs to show up when someone searches 'dantache doctor Aurangabad'."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "67b574a7-af55-4aa2-96a7-db0a2a019965",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "GOOGLE BUSINESS PROFILE (GBP) \u2014 THE ESSENTIALS:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "GOOGLE BUSINESS PROFILE (GBP) \u2014 THE ESSENTIALS:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "461a55ce-1be7-4080-b704-bdd4bbbbe6a9",
+      "slide_number": 7,
+      "title": "Strategic Framework",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "46% of all Google searches have local intent",
+            "'Near me' searches have grown 500%+ in India since 2018",
+            "76% of people who search for something nearby visit a business within 24 hours",
+            "Use Google Keyword Planner with location set to Maharashtra cities",
+            "Search for Marathi equivalents: 'doctor' \u2192 '\u0921\u0949\u0915\u094d\u091f\u0930', 'tuition' \u2192 '\u0936\u093f\u0915\u0935\u0923\u0940', 'tailor' \u2192 '\u0936\u093f\u0902\u092a\u0940'"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "46% of all Google searches have local intent",
+              "'Near me' searches have grown 500%+ in India since 2018",
+              "76% of people who search for something nearby visit a business within 24 hours",
+              "Use Google Keyword Planner with location set to Maharashtra cities",
+              "Search for Marathi equivalents: 'doctor' \u2192 '\u0921\u0949\u0915\u094d\u091f\u0930', 'tuition' \u2192 '\u0936\u093f\u0915\u0935\u0923\u0940', 'tailor' \u2192 '\u0936\u093f\u0902\u092a\u0940'"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These elements form the operational framework for digital marketing."
+      ]
+    },
+    {
+      "slide_uuid": "8f3a40eb-89bb-4071-ab69-473061062f5c",
+      "slide_number": 8,
+      "title": "Implementation Components",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Use Google Keyword Planner with location set to Maharashtra cities",
+            "Search for Marathi equivalents: 'doctor' \u2192 '\u0921\u0949\u0915\u094d\u091f\u0930', 'tuition' \u2192 '\u0936\u093f\u0915\u0935\u0923\u0940', 'tailor' \u2192 '\u0936\u093f\u0902\u092a\u0940'",
+            "Include Hinglish: 'best clinic near me', 'coaching class nearby', 'ladies parlour Beed'"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Use Google Keyword Planner with location set to Maharashtra cities",
+              "Search for Marathi equivalents: 'doctor' \u2192 '\u0921\u0949\u0915\u094d\u091f\u0930', 'tuition' \u2192 '\u0936\u093f\u0915\u0935\u0923\u0940', 'tailor' \u2192 '\u0936\u093f\u0902\u092a\u0940'",
+              "Include Hinglish: 'best clinic near me', 'coaching class nearby', 'ladies parlour Beed'"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "The implementation components that bridge strategy to execution."
+      ]
+    },
+    {
+      "slide_uuid": "12462488-c902-40be-a123-debd0feb06b0",
+      "slide_number": 9,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "4f223500-c78b-47ce-a75b-96a59bf3d1e9",
+      "slide_number": 10,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "1. CLAIM AND VERIFY: The first step. Many Maharashtra businesses already have an unclaimed GBP created by Google from Maps data. Claim it at business.google.com. Verification is typically by postcard (arrives in 12-14 days to Indian addresses) or phone."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "1. CLAIM AND VERIFY: The first step. Many Maharashtra businesses already have an unclaimed GBP created by Google from Maps data. Claim it at business.google.com. Verification is typically by postcard (arrives in 12-14 days to Indian addresses) or phone."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "b15ba968-6f46-446f-af90-e77c02da7f47",
+      "slide_number": 11,
+      "title": "Industry Structure & Players",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "2. COMPLETE EVERY FIELD: Name (consistent with signage), category (primary + up to 9 secondary), address (pin-point accurate), phone (WhatsApp number preferred in India), website (can be a free Google Site if no website exists), hours (including lunch closures \u2014 common in smaller towns), attributes ('women-led', 'Marathi-speaking staff', 'wheelchair accessible')."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "2. COMPLETE EVERY FIELD: Name (consistent with signage), category (primary + up to 9 secondary), address (pin-point accurate), phone (WhatsApp number preferred in India), website (can be a free Google Site if no website exists), hours (including lunch closures \u2014 common in smaller towns), attributes ('women-led', 'Marathi-speaking staff', 'wheelchair accessible')."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of industry structure & players."
+      ]
+    },
+    {
+      "slide_uuid": "589d938e-224d-49f9-a97b-2d1f0e063461",
+      "slide_number": 12,
+      "title": "Framework for Analysis",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "3. PHOTOS ARE THE NEW STOREFRONT: Businesses with 100+ photos get 520% more calls than the average. In India, photos of the actual shop interior, the owner, products, and happy customers build trust. For clinics \u2014 doctor's photo, waiting area, equipment. For restaurants \u2014 food photos (the most searched category), menu board, seating."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "3. PHOTOS ARE THE NEW STOREFRONT: Businesses with 100+ photos get 520% more calls than the average. In India, photos of the actual shop interior, the owner, products, and happy customers build trust. For clinics \u2014 doctor's photo, waiting area, equipment. For restaurants \u2014 food photos (the most searched category), menu board, seating."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of framework for analysis."
+      ]
+    },
+    {
+      "slide_uuid": "d245d422-e6cc-49e1-b2e8-108ccf4a760c",
+      "slide_number": 13,
+      "title": "Interactive: GBP Hands-on Workshop",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Each student creates or audits a real Google Business Profile for a local business they know. Checklist: category accuracy, photo count (minimum 10), review response rate, post frequency, Q&A completeness, Marathi description quality. Present findings with screenshots."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Each student creates or audits a real Google Business Profile for a local business they know. Checklist: category accuracy, photo count (minimum 10), review response rate, post frequency, Q&A complete"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Each student creates or audits a real Google Business Profile for a local business they know. Checklist: category accuracy, photo count (minimum 10), review response rate, post frequency, Q&A completeness, Marathi description quality. Present findings with screenshots. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "bbc1f426-c1d7-4ec1-b3e8-0f857d2d619b",
+      "slide_number": 14,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Google. 'Google Business Profile Help Center \u2014 Optimise Your Profile'. support.google.com/business."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Google. 'Google Business Profile Help Center \u2014 Optimise Your Profile'. support.google.com/business."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "28f681c0-1266-4bcf-a2d5-4f1ac7971ce0",
+      "slide_number": 15,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO3.1: Set up and optimise a Google Business Profile for a local Maharashtra business \u2014 clinic, coaching cl",
+            "LO3.2: Conduct keyword research in Marathi and Hinglish for local search queries: 'Aurangabad madhe best de",
+            "LO3.3: Evaluate the ranking factors that determine local pack visibility: proximity, relevance, prominence,"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Set up and optimise a Google Business Profile for a local Maharashtra business \u2014 clinic, coaching cl",
+              "Conduct keyword research in Marathi and Hinglish for local search queries: 'Aurangabad madhe best de",
+              "Evaluate the ranking factors that determine local pack visibility: proximity, relevance, prominence,"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "1700f855-9af2-491a-b1d4-38712def5c0c",
+      "slide_number": 16,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Vernacular Content Marketing and YouTube Strategy. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Vernacular Content Marketing and YouTube Strategy Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

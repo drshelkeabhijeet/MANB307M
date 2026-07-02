@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "b648ebbb-d697-4c74-bcc7-7152f70c0a00",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_03",
+  "lecture_title": "Local Search, Google My Business, and Vernacular SEO",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.1"
+  ],
+  "content": "When someone in Aurangabad searches 'best vada pav near me' or 'clinic for skin problem in Beed', they don't want national results \u2014 they want the shop two streets away. Local search is the most undervalued digital marketing channel in India.\n\nWHY LOCAL SEARCH MATTERS IN INDIA:\n- 46% of all Google searches have local intent\n- 'Near me' searches have grown 500%+ in India since 2018\n- 76% of people who search for something nearby visit a business within 24 hours\n- 28% of those searches result in a purchase\n\nIn Maharashtra's smaller cities and towns, local search is often the ONLY digital marketing a business needs. A dentist in Aurangabad doesn't need Instagram ads \u2014 she needs to show up when someone searches 'dantache doctor Aurangabad'.\n\nGOOGLE BUSINESS PROFILE (GBP) \u2014 THE ESSENTIALS:\n\n1. CLAIM AND VERIFY: The first step. Many Maharashtra businesses already have an unclaimed GBP created by Google from Maps data. Claim it at business.google.com. Verification is typically by postcard (arrives in 12-14 days to Indian addresses) or phone.\n\n2. COMPLETE EVERY FIELD: Name (consistent with signage), category (primary + up to 9 secondary), address (pin-point accurate), phone (WhatsApp number preferred in India), website (can be a free Google Site if no website exists), hours (including lunch closures \u2014 common in smaller towns), attributes ('women-led', 'Marathi-speaking staff', 'wheelchair accessible').\n\n3. PHOTOS ARE THE NEW STOREFRONT: Businesses with 100+ photos get 520% more calls than the average. In India, photos of the actual shop interior, the owner, products, and happy customers build trust. For clinics \u2014 doctor's photo, waiting area, equipment. For restaurants \u2014 food photos (the most searched category), menu board, seating.\n\n4. REVIEWS \u2014 THE TRUST CURRENCY: A 0.1 star increase can drive 5-10% more conversions. In Maharashtra, customers read 3-5 reviews before deciding. Respond to every review \u2014 positive ('Dhanyavad! Aaplya feedback mule amhi aajun sudharna karto') and negative. Never argue publicly.\n\n5. POSTS AND UPDATES: Weekly posts (offers, events, new products) signal active management to Google's algorithm. A coaching class posting 'Admission Open for JEE Batch \u2014 Limited Seats' appears more relevant than a dormant listing.\n\n6. Q&A SECTION: Pre-populate common questions with answers: 'Kay UPI accepted ahe ka?' (Is UPI accepted?), 'Parking facility ahe ka?' (Is parking available?), 'Sunday la open ahe ka?'\n\nVERNACULAR SEO \u2014 THE MARATHI OPPORTUNITY:\n\nOnly 10% of Indians speak English. In Marathwada, 70%+ of the population primarily uses Marathi. But most businesses optimise their digital presence only in English \u2014 missing the majority of their potential customers.\n\nKEYWORD RESEARCH IN MARATHI:\n- Use Google Keyword Planner with location set to Maharashtra cities\n- Search for Marathi equivalents: 'doctor' \u2192 '\u0921\u0949\u0915\u094d\u091f\u0930', 'tuition' \u2192 '\u0936\u093f\u0915\u0935\u0923\u0940', 'tailor' \u2192 '\u0936\u093f\u0902\u092a\u0940'\n- Include Hinglish: 'best clinic near me', 'coaching class nearby', 'ladies parlour Beed'\n- The Marathi script vs. transliterated Marathi: '\u091c\u094d\u0935\u0947\u0932\u0930\u0940 \u0936\u0949\u092a \u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926' and 'jewellery shop Aurangabad' are different searches with different competition\n\nLOCAL SEO RANKING FACTORS:\n\nGoogle's local algorithm (the 'Local Pack' \u2014 the 3 results shown on a map) uses three primary signals:\n1. RELEVANCE: How well does the GBP match the search? Category selection is critical \u2014 choosing 'Dentist' vs. 'Dental Clinic' determines which queries trigger your listing.\n2. DISTANCE: How far is the business from the searcher? You can't optimise for distance, but you can ensure your pin is precisely placed.\n3. PROMINENCE: How well-known is the business? This is where reviews, photos, posts, backlinks from local news sites, and citations (consistent NAP \u2014 Name, Address, Phone \u2014 across directories) matter.\n\nTHE AURANGABAD CLINIC CASE:\nDr. Patil's Skin Clinic in Aurangabad had zero digital presence. After claiming GBP, adding 25 photos, collecting 40 reviews (4.7 stars), and translating the description into Marathi, monthly profile views went from 0 to 1,200+, direction requests from 0 to 300/month, and new patient inquiries from Google increased 5x \u2014 all without spending a single rupee on ads.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "90ad8b6f-a733-4fc6-968d-1356024df852",
+      "lo_id": "LO3.1",
+      "statement": "Set up and optimise a Google Business Profile for a local Maharashtra business \u2014 clinic, coaching class, restaurant, or retail shop \u2014 including categories, attributes, photos, posts, Q&A, and review management.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "1a0220b1-cf5d-4b26-a784-2483b6f4b29c",
+      "lo_id": "LO3.2",
+      "statement": "Conduct keyword research in Marathi and Hinglish for local search queries: 'Aurangabad madhe best dentist', 'Parbhani la tuition classes', 'Beed madhe ladies tailor' \u2014 identifying volume, competition, and intent.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "d694d005-83bd-4853-a235-5cd38054ebcf",
+      "lo_id": "LO3.3",
+      "statement": "Evaluate the ranking factors that determine local pack visibility: proximity, relevance, prominence, reviews, and GBP completeness \u2014 using real Maharashtra business examples.",
+      "blooms_level": "evaluate"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Local Search, Google My Business, and Vernacular SEO"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "6e687bc0-e3a2-4829-a131-c1e2ccc29abd",
+      "component_type": "GBP Hands-on Workshop",
+      "description": "Each student creates or audits a real Google Business Profile for a local business they know. Checklist: category accuracy, photo count (minimum 10), review response rate, post frequency, Q&A completeness, Marathi description quality. Present findings with screenshots.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "e21f22fc-024d-4c07-917f-5af4246e7855",
+      "reference_citations": "Google. 'Google Business Profile Help Center \u2014 Optimise Your Profile'. support.google.com/business.",
+      "reading_type": "Official Documentation"
+    }
+  ]
+}

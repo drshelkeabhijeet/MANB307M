@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "952658f9-1d4b-46d1-951a-8cc5c1899cba",
+  "lecture_uuid": "3db0b320-e969-4ca2-a99e-e8458f8e9aeb",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "319deeb2-1aed-4d1a-a135-9aaa278ab849",
+      "slide_number": 1,
+      "title": "Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audi"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audi"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to Paid Social Media Advertising: Facebook, Instagram, and LinkedIn Ads. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "b6ec7879-6fd4-454e-97b3-3b98c6c15512",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO9.1: Configure a Meta Ads campaign: objective selection, audience targeting (demograp",
+            "LO9.2: Compare Meta Ads Manager vs. LinkedIn Campaign Manager \u2014 when to use which, Indi",
+            "LO9.3: Calculate ROAS and optimise a paid social campaign using A/B testing of creative"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Configure a Meta Ads campaign: objective selection, audience targeting (demograp",
+              "Compare Meta Ads Manager vs. LinkedIn Campaign Manager \u2014 when to use which, Indi",
+              "Calculate ROAS and optimise a paid social campaign using A/B testing of creative"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "36457f96-ec61-407f-abf9-fa984e5a5783",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audience targeting: Core (location, demographics, interests), Custom (retargeting via Pixel), Lookalike (1-5% similarity to best customers). Indian cost benchmarks: CPC Rs. 8-25 (fashion/beauty), CPM Rs. 150-400, CPA Rs. 200-600 (D2C). Carousel ads outperform single-image by 30-50%."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "META ADS (Facebook + Instagram): Reaches 500M+ in India. Campaign objectives: Awareness, Consideration, Conversion. Audience targeting: Core (location, demographics, interests), Custom (retargeting via Pixel), Lookalike (1-5% similarity to best customers). Indian cost benchmarks: CPC Rs. 8-25 (fashion/beauty), CPM Rs. 150-400, CPA Rs. 200-600 (D2C). Carousel ads outperform single-image by 30-50%."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "dad501d9-494c-47a0-aa6c-b46aca764693",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "LINKEDIN ADS: CPC Rs. 200-500, higher quality B2B audience. Sponsored Content for thought leadership, Message Ads for high-ticket outreach, Lead Gen Forms. The 3-3-3 Testing Rule: 3 creatives \u00d7 3 audiences \u00d7 3 days, then scale winners."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "LINKEDIN ADS: CPC Rs. 200-500, higher quality B2B audience. Sponsored Content for thought leadership, Message Ads for high-ticket outreach, Lead Gen Forms. The 3-3-3 Testing Rule: 3 creatives \u00d7 3 audiences \u00d7 3 days, then scale winners."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "c50ab2b8-7c17-454e-a05b-5df74bb18c20",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "42f9db2f-aadc-4ea5-8207-68197db42e28",
+      "slide_number": 6,
+      "title": "Interactive: Ads Manager Simulation",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "In Meta Ads Manager sandbox, students set up a mock campaign for an Indian D2C brand \u2014 audience, budget, creatives, KPIs."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "In Meta Ads Manager sandbox, students set up a mock campaign for an Indian D2C brand \u2014 audience, budget, creatives, KPIs."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. In Meta Ads Manager sandbox, students set up a mock campaign for an Indian D2C brand \u2014 audience, budget, creatives, KPIs. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "89aafb99-e5c2-4820-9a32-ba078301853b",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Meta for Business. 'Facebook Ads Guide'. business.facebook.com."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Meta for Business. 'Facebook Ads Guide'. business.facebook.com."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "2d45ddc8-4040-48a9-9f40-a301ca238017",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO9.1: Configure a Meta Ads campaign: objective selection, audience targeting (demographic, interest, looka",
+            "LO9.2: Compare Meta Ads Manager vs. LinkedIn Campaign Manager \u2014 when to use which, Indian cost benchmarks (",
+            "LO9.3: Calculate ROAS and optimise a paid social campaign using A/B testing of creatives, audiences, and pl"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Configure a Meta Ads campaign: objective selection, audience targeting (demographic, interest, looka",
+              "Compare Meta Ads Manager vs. LinkedIn Campaign Manager \u2014 when to use which, Indian cost benchmarks (",
+              "Calculate ROAS and optimise a paid social campaign using A/B testing of creatives, audiences, and pl"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "8f564687-45ea-43dd-b72d-bc22741a65e3",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Influencer Marketing and Social Media Analytics & ROI. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Influencer Marketing and Social Media Analytics & ROI Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

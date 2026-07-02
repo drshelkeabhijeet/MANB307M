@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "6ae10cdf-7980-4844-b9e3-32a004a44252",
+  "lecture_uuid": "63e1017f-0054-4fb4-8d37-45ab49b3f25f",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 16,
+    "total_duration_seconds": 2910,
+    "interactive_slide_indices": [
+      13,
+      15
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 115,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "f111bee3-3bb2-4163-8f49-b4cb3dcf2105",
+      "slide_number": 1,
+      "title": "Vernacular Content Marketing and YouTube Strategy",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Vernacular Content Marketing and YouTube Strategy"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Mah"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Vernacular Content Marketing and YouTube Strategy"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Mah"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to Vernacular Content Marketing and YouTube Strategy. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "08278eb8-a480-4968-aea1-e1dca54f9069",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO4.1: Develop a vernacular content strategy for a Maharashtra MSME \u2014 selecting Marathi",
+            "LO4.2: Create a YouTube content plan for a local business: channel setup, video types (",
+            "LO4.3: Analyse successful vernacular content creators in Maharashtra \u2014 Marathi YouTube "
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Develop a vernacular content strategy for a Maharashtra MSME \u2014 selecting Marathi",
+              "Create a YouTube content plan for a local business: channel setup, video types (",
+              "Analyse successful vernacular content creators in Maharashtra \u2014 Marathi YouTube "
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "df6d8eb3-be48-44e0-99fe-7121389f5341",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Maharashtra, Marathi content consumption on YouTube alone grew 170% between 2020-2024. If you're only creating content in English, you're invisible to the majority."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Maharashtra, Marathi content consumption on YouTube alone grew 170% between 2020-2024. If you're only creating content in English, you're invisible to the majority."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "3f25c1a3-aa4e-41b3-8dd3-57d85e8cc3af",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "THE VERNACULAR CONTENT OPPORTUNITY:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "THE VERNACULAR CONTENT OPPORTUNITY:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "c3b88e4c-6d78-477f-9d4a-7ec053336eb5",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "1. MASSIVE UNDERSERVED AUDIENCE: There are 83 million Marathi speakers in India. Yet Marathi-language business content is scarce compared to English. A Marathi video about 'GST registration for small business' has far less competition than the same in English \u2014 and reaches the exact audience that needs it."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "1. MASSIVE UNDERSERVED AUDIENCE: There are 83 million Marathi speakers in India. Yet Marathi-language business content is scarce compared to English. A Marathi video about 'GST registration for small business' has far less competition than the same in English \u2014 and reaches the exact audience that needs it."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "45901e52-ec47-4a63-8753-8a5f22a500af",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "2. HIGHER ENGAGEMENT: Vernacular content consistently outperforms English content on engagement metrics in non-metro Maharashtra. A Marathi Facebook post gets 2-3x more comments and shares than an English post for the same business. People comment, share, and trust content in their mother tongue."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "2. HIGHER ENGAGEMENT: Vernacular content consistently outperforms English content on engagement metrics in non-metro Maharashtra. A Marathi Facebook post gets 2-3x more comments and shares than an English post for the same business. People comment, share, and trust content in their mother tongue."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "0e2160be-cc41-4c80-8e05-8fa309dc6901",
+      "slide_number": 7,
+      "title": "Strategic Framework",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertiliser shop showing 'How to test soil pH at home' in Marathi.",
+            "HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: '\u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u092e\u0927\u094d\u092f\u0947 GST \u0930\u091c\u093f\u0938\u094d\u091f\u094d\u0930\u0947\u0936\u0928 \u0915\u0938\u0947 \u0915\u0930\u093e\u0935\u0947 \u2014 Step by Step Guide' (How to do GST registration in Aurangabad).",
+            "INFOGRAPHICS: Visual, shareable, language-agnostic. Crop cycle calendars, loan eligibility checklists, UPI safety tips \u2014 in Marathi text.",
+            "VIDEO TYPES THAT WORK:",
+            "PRODUCT DEMOS: 'Himroo saree kaise banti hai \u2014 full process' (How Himroo sarees are made \u2014 full process). 10-15 minutes, close-up shots, Marathi narration."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertilise",
+              "HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: '\u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u092e\u0927\u094d\u092f\u0947 GST \u0930\u091c\u093f\u0938\u094d\u091f\u094d\u0930\u0947\u0936\u0928 \u0915\u0938\u0947 \u0915\u0930\u093e\u0935\u0947 \u2014 Step by Step Guide' (How to do GST ",
+              "INFOGRAPHICS: Visual, shareable, language-agnostic. Crop cycle calendars, loan eligibility checklists, UPI safety tips \u2014 in Marathi text.",
+              "VIDEO TYPES THAT WORK:",
+              "PRODUCT DEMOS: 'Himroo saree kaise banti hai \u2014 full process' (How Himroo sarees are made \u2014 full process). 10-15 minutes, close-up shots, Marathi narra"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These elements form the operational framework for digital marketing."
+      ]
+    },
+    {
+      "slide_uuid": "a8cb3479-f5b6-4a35-9e88-9d6c4a1d4102",
+      "slide_number": 8,
+      "title": "Implementation Components",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "VIDEO TYPES THAT WORK:",
+            "PRODUCT DEMOS: 'Himroo saree kaise banti hai \u2014 full process' (How Himroo sarees are made \u2014 full process). 10-15 minutes, close-up shots, Marathi narration.",
+            "CUSTOMER TESTIMONIALS: 3-5 minute talking-head videos. Real customers, real Marathi, real results. Most trusted format."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "VIDEO TYPES THAT WORK:",
+              "PRODUCT DEMOS: 'Himroo saree kaise banti hai \u2014 full process' (How Himroo sarees are made \u2014 full process). 10-15 minutes, close-up shots, Marathi narra",
+              "CUSTOMER TESTIMONIALS: 3-5 minute talking-head videos. Real customers, real Marathi, real results. Most trusted format."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "The implementation components that bridge strategy to execution."
+      ]
+    },
+    {
+      "slide_uuid": "d4a39a7d-a839-44a3-9abb-baea7a588925",
+      "slide_number": 9,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "6cf29439-7936-4192-87bd-7268ed5d90ec",
+      "slide_number": 10,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "3. THE WHATSAPP FACTOR: Marathi content spreads organically through WhatsApp groups \u2014 the primary distribution channel for tier-2/3 Maharashtra. A helpful Marathi video about 'Paani filtration plant setup' (water filtration setup) shared in a farmers' WhatsApp group reaches the exact target audience at zero distribution cost."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "3. THE WHATSAPP FACTOR: Marathi content spreads organically through WhatsApp groups \u2014 the primary distribution channel for tier-2/3 Maharashtra. A helpful Marathi video about 'Paani filtration plant setup' (water filtration setup) shared in a farmers' WhatsApp group reaches the exact target audience at zero distribution cost."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "71d47b36-c5e0-4ede-8800-33bb42795eb7",
+      "slide_number": 11,
+      "title": "Industry Structure & Players",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "VERNACULAR CONTENT TYPES FOR BUSINESS:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "VERNACULAR CONTENT TYPES FOR BUSINESS:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of industry structure & players."
+      ]
+    },
+    {
+      "slide_uuid": "cc1b7fde-3fae-4226-88bc-0336c09beb23",
+      "slide_number": 12,
+      "title": "Framework for Analysis",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "- SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertiliser shop showing 'How to test soil pH at home' in Marathi. - HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: '\u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u092e\u0927\u094d\u092f\u0947 GST \u0930\u091c\u093f\u0938\u094d\u091f\u094d\u0930\u0947\u0936\u0928 \u0915\u0938\u0947 \u0915\u0930\u093e\u0935\u0947 \u2014 Step by Step Guide' (How to do GST registration in Aurangabad)."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "- SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertiliser shop showing 'How to test soil pH at home' in Marathi. - HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: '\u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u092e\u0927\u094d\u092f\u0947 GST \u0930\u091c\u093f\u0938\u094d\u091f\u094d\u0930\u0947\u0936\u0928 \u0915\u0938\u0947 \u0915\u0930\u093e\u0935\u0947 \u2014 Step by Step Guide' (How to do GST registration in Aurangabad)."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of framework for analysis."
+      ]
+    },
+    {
+      "slide_uuid": "9616986c-a41c-4eaf-a0f1-49c2740d0d06",
+      "slide_number": 13,
+      "title": "Interactive: Vernacular Video Sprint",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "In pairs, script and storyboard a 60-second Marathi YouTube Short promoting a local business (choose from: Aurangabad Himroo weaver, Jalna orange farmer, Beed papad SHG, Parbhani coaching class). Record a draft on phone if comfortable. Focus: hook in first 3 seconds, clear CTA, Marathi captions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "In pairs, script and storyboard a 60-second Marathi YouTube Short promoting a local business (choose from: Aurangabad Himroo weaver, Jalna orange farmer, Beed papad SHG, Parbhani coaching class). Reco"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. In pairs, script and storyboard a 60-second Marathi YouTube Short promoting a local business (choose from: Aurangabad Himroo weaver, Jalna orange farmer, Beed papad SHG, Parbhani coaching class). Record a draft on phone if comfortable. Focus: hook in first 3 seconds, clear CTA, Marathi captions. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "258b4c51-c4db-4a9b-addf-e174a6b327d0",
+      "slide_number": 14,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Google + KPMG (2024). 'Indian Languages \u2014 Defining India's Internet: Content Creation Trends'."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Google + KPMG (2024). 'Indian Languages \u2014 Defining India's Internet: Content Creation Trends'."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "67e7ff39-93a1-48da-90d6-57dbe8dd71ae",
+      "slide_number": 15,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO4.1: Develop a vernacular content strategy for a Maharashtra MSME \u2014 selecting Marathi/Hinglish content ty",
+            "LO4.2: Create a YouTube content plan for a local business: channel setup, video types (product demos, testi",
+            "LO4.3: Analyse successful vernacular content creators in Maharashtra \u2014 Marathi YouTube channels (Bhadipa, M"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Develop a vernacular content strategy for a Maharashtra MSME \u2014 selecting Marathi/Hinglish content ty",
+              "Create a YouTube content plan for a local business: channel setup, video types (product demos, testi",
+              "Analyse successful vernacular content creators in Maharashtra \u2014 Marathi YouTube channels (Bhadipa, M"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "4e392076-bd1e-4012-b559-f9a307c586f2",
+      "slide_number": 16,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: WhatsApp Business Masterclass. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview WhatsApp Business Masterclass Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

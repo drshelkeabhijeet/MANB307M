@@ -1,0 +1,14 @@
+{
+  "project_uuid": "4465ee3f-949f-48eb-bb38-e1b7a0717085",
+  "owner_profile": "dean_mktg",
+  "institution": "National Business School",
+  "active_platform_version": "1.3.0",
+  "build_telemetry": {
+    "total_lectures_compiled": 0,
+    "last_validated_at": "2026-06-26T14:06:52.567372Z"
+  },
+  "dirty_invalidation_matrix": {
+    "course_profile": false,
+    "stale_lecture_nodes": []
+  }
+}

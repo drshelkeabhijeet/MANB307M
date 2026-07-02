@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "4c1f04ea-ddda-42ac-97d3-a2718fda1327",
+  "lecture_uuid": "1b90b225-1d85-46d2-a01d-cd9ec50191ec",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 14,
+    "total_duration_seconds": 2610,
+    "interactive_slide_indices": [
+      11,
+      13
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "7f73106e-0adf-4659-9b6a-97257a33502c",
+      "slide_number": 1,
+      "title": "Understanding the Indian Digital Consumer",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "Understanding the Indian Digital Consumer"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "India is not one market \u2014 it is a dozen markets, each with distinct digital behaviour. Understanding these segments is t"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "Understanding the Indian Digital Consumer"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing India is not one market \u2014 it is a dozen markets, each with distinct digital behaviour. Understanding these segments is t"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to Understanding the Indian Digital Consumer. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "e8024ff6-2579-4995-a4bf-bce2dd8555ec",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO2.1: Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), l",
+            "LO2.2: Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp)",
+            "LO2.3: Design a digital persona for a rural/semi-urban Maharashtra consumer \u2014 a farmer,"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), l",
+              "Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp)",
+              "Design a digital persona for a rural/semi-urban Maharashtra consumer \u2014 a farmer,"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "26890696-62fd-4dc1-bafc-902345f7450a",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "India is not one market \u2014 it is a dozen markets, each with distinct digital behaviour. Understanding these segments is the foundation of effective digital marketing."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "India is not one market \u2014 it is a dozen markets, each with distinct digital behaviour. Understanding these segments is the foundation of effective digital marketing."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "f2ce88ca-03ac-49a7-a1fb-84177b8432dc",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "CONSUMER SEGMENTS:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "CONSUMER SEGMENTS:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "83d2a6dc-a99b-4e4b-8e8a-cfc726bec0d0",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "1. THE METRO PROFESSIONAL (Mumbai, Pune, Thane): English-dominant, high disposable income, multi-device (phone + laptop + smart TV), heavy Instagram and LinkedIn use, comfortable with online transactions, influenced by global trends and premium positioning. Monthly digital transaction value: Rs. 25,000-50,000+."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "1. THE METRO PROFESSIONAL (Mumbai, Pune, Thane): English-dominant, high disposable income, multi-device (phone + laptop + smart TV), heavy Instagram and LinkedIn use, comfortable with online transactions, influenced by global trends and premium positioning. Monthly digital transaction value: Rs. 25,000-50,000+."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "e3a0120d-7c3f-4fb8-92e6-951ffe3cd06b",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "2. THE TIER-2 ASPIRANT (Aurangabad, Nashik, Kolhapur): Hinglish/Marathi-dominant, mobile-first (80%+ smartphone only), price-sensitive but brand-aware, heavy WhatsApp and YouTube use, growing comfort with UPI and COD, influenced by regional influencers and peer recommendations. Monthly digital transaction value: Rs. 5,000-15,000."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "2. THE TIER-2 ASPIRANT (Aurangabad, Nashik, Kolhapur): Hinglish/Marathi-dominant, mobile-first (80%+ smartphone only), price-sensitive but brand-aware, heavy WhatsApp and YouTube use, growing comfort with UPI and COD, influenced by regional influencers and peer recommendations. Monthly digital transaction value: Rs. 5,000-15,000."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "fa5a1343-7c31-4305-82ef-c27b65f451fb",
+      "slide_number": 7,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "9a8282a9-6763-428f-bdd8-dedd1e659309",
+      "slide_number": 8,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "3. THE RURAL ADOPTER (Marathwada villages \u2014 Parbhani, Beed, Osmanabad, Hingoli): Marathi-dominant, mobile-only (often a shared device), low data consumption, primarily WhatsApp and YouTube, cash-preferred but UPI adoption growing fast, influenced by village-level WhatsApp groups, local shopkeepers, and family. Monthly digital transaction value: Rs. 500-3,000."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "3. THE RURAL ADOPTER (Marathwada villages \u2014 Parbhani, Beed, Osmanabad, Hingoli): Marathi-dominant, mobile-only (often a shared device), low data consumption, primarily WhatsApp and YouTube, cash-preferred but UPI adoption growing fast, influenced by village-level WhatsApp groups, local shopkeepers, and family. Monthly digital transaction value: Rs. 500-3,000."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "b520e2aa-1d66-4157-a1e5-83809e9cc66d",
+      "slide_number": 9,
+      "title": "Industry Structure & Players",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "THE INDIAN DIGITAL CONSUMER JOURNEY:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "THE INDIAN DIGITAL CONSUMER JOURNEY:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of industry structure & players."
+      ]
+    },
+    {
+      "slide_uuid": "6efe9fba-e4ef-4581-96f6-98c66a0b5d04",
+      "slide_number": 10,
+      "title": "Framework for Analysis",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "DISCOVERY: 80% of Indian consumers start their purchase journey on Google or YouTube. But in rural Maharashtra, WhatsApp forwards and group recommendations are equally powerful discovery channels. A farmer learns about a new pesticide not from an ad, but from a WhatsApp video shared by another farmer in his mandal."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "DISCOVERY: 80% of Indian consumers start their purchase journey on Google or YouTube. But in rural Maharashtra, WhatsApp forwards and group recommendations are equally powerful discovery channels. A farmer learns about a new pesticide not from an ad, but from a WhatsApp video shared by another farmer in his mandal."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of framework for analysis."
+      ]
+    },
+    {
+      "slide_uuid": "412777e0-6f3a-412c-aec7-c01c3707e17e",
+      "slide_number": 11,
+      "title": "Interactive: Persona Building Workshop",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "In groups of 3, build a detailed digital persona for one of: (a) a 35-year-old farmer in Jalna district, (b) a 22-year-old female student in Aurangabad, (c) a 45-year-old kirana store owner in Nanded. Map their digital day \u2014 which apps, what times, what languages, what triggers a purchase. Present in 3-minute pitches."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "In groups of 3, build a detailed digital persona for one of: (a) a 35-year-old farmer in Jalna district, (b) a 22-year-old female student in Aurangabad, (c) a 45-year-old kirana store owner in Nanded."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. In groups of 3, build a detailed digital persona for one of: (a) a 35-year-old farmer in Jalna district, (b) a 22-year-old female student in Aurangabad, (c) a 45-year-old kirana store owner in Nanded. Map their digital day \u2014 which apps, what times, what languages, what triggers a purchase. Present in 3-minute pitches. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "265a12c0-8a1a-43c0-a3f5-5a5187167b73",
+      "slide_number": 12,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "BCG + Google (2023). 'The Digital Future of India: Consumer Segmentation Report'."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "BCG + Google (2023). 'The Digital Future of India: Consumer Segmentation Report'."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "705de8fe-fddd-42fe-8c6c-4601f38afcf8",
+      "slide_number": 13,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO2.1: Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), language (English vs.",
+            "LO2.2: Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp), evaluation (review",
+            "LO2.3: Design a digital persona for a rural/semi-urban Maharashtra consumer \u2014 a farmer, a student, a homema"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), language (English vs.",
+              "Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp), evaluation (review",
+              "Design a digital persona for a rural/semi-urban Maharashtra consumer \u2014 a farmer, a student, a homema"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "3764746a-eef5-4fd3-ac70-03c091b6612b",
+      "slide_number": 14,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Local Search, Google My Business, and Vernacular SEO. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Local Search, Google My Business, and Vernacular SEO Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "5ac3e179-5d41-4dae-bce7-3657be7849e8",
+  "lecture_uuid": "d7ec3bdc-f775-420a-85fe-b8d90af39485",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 16,
+    "total_duration_seconds": 2910,
+    "interactive_slide_indices": [
+      13,
+      15
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 100,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "bdbae66f-4856-4926-a804-928e0940e5db",
+      "slide_number": 1,
+      "title": "WhatsApp Business Masterclass",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "WhatsApp Business Masterclass"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "WhatsApp is not just a messaging app in India \u2014 it is the country's operating system for commerce. With 500M+ Indian use"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "WhatsApp Business Masterclass"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing WhatsApp is not just a messaging app in India \u2014 it is the country's operating system for commerce. With 500M+ Indian use"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to WhatsApp Business Masterclass. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "69b0a7b9-8e94-44ee-83fa-5e3e930b27c3",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO5.1: Set up and configure a WhatsApp Business account for a Maharashtra SME: catalogu",
+            "LO5.2: Design a WhatsApp marketing funnel: broadcast lists, status updates, catalogue s",
+            "LO5.3: Calculate ROI for a WhatsApp-first marketing strategy by comparing acquisition c"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Set up and configure a WhatsApp Business account for a Maharashtra SME: catalogu",
+              "Design a WhatsApp marketing funnel: broadcast lists, status updates, catalogue s",
+              "Calculate ROI for a WhatsApp-first marketing strategy by comparing acquisition c"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 3 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "80945819-58ef-4948-b83e-6efae37e7b0e",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "WhatsApp is not just a messaging app in India \u2014 it is the country's operating system for commerce. With 500M+ Indian users, it is where businesses and customers already are. The question is not 'should I use WhatsApp for marketing?' \u2014 it is 'how do I use it without being spammy?'"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "WhatsApp is not just a messaging app in India \u2014 it is the country's operating system for commerce. With 500M+ Indian users, it is where businesses and customers already are. The question is not 'should I use WhatsApp for marketing?' \u2014 it is 'how do I use it without being spammy?'"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "86605e23-c921-4f55-89e2-779488ef6e57",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "WHY WHATSAPP FOR INDIAN BUSINESS:"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "WHY WHATSAPP FOR INDIAN BUSINESS:"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "8187dcd8-dfcb-4048-9d7b-eb7b05b2cbff",
+      "slide_number": 5,
+      "title": "Key Drivers & Enablers",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "1. ZERO DISCOVERY COST: Your customer already has WhatsApp on their phone. No app to download, no account to create. The friction is zero."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "1. ZERO DISCOVERY COST: Your customer already has WhatsApp on their phone. No app to download, no account to create. The friction is zero."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore key drivers & enablers."
+      ]
+    },
+    {
+      "slide_uuid": "17554319-b6a9-40f8-afbe-dd57d6f4bfe6",
+      "slide_number": 6,
+      "title": "Comparison & Strategic Contrast",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "2. 98% OPEN RATE: WhatsApp messages have dramatically higher open rates than email (18-25%) or SMS. A broadcast message to 100 customers will be seen by ~98 of them within 5 minutes."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "2. 98% OPEN RATE: WhatsApp messages have dramatically higher open rates than email (18-25%) or SMS. A broadcast message to 100 customers will be seen by ~98 of them within 5 minutes."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore comparison & strategic contrast."
+      ]
+    },
+    {
+      "slide_uuid": "50acb74f-c264-4866-85fb-3a81d3598ed0",
+      "slide_number": 7,
+      "title": "Strategic Framework",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "WhatsApp Business App: Free. For small businesses (single user). Features: business profile, catalogue (500 products), quick replies, labels, greeting/away messages, broadcast lists (256 contacts max per list). Ideal for: kirana stores, clinics, coaching classes, individual service providers, SHGs.",
+            "Download WhatsApp Business (separate app \u2014 can run alongside regular WhatsApp with a different number)",
+            "Business name (consistent with signage/GBP), category (important for discovery), description in Marathi + English, address with pin, business hours, email, website link",
+            "Catalogue: Add products/services with photo, name (Marathi + English), price, description, product code/link",
+            "Quick Replies: Pre-save answers to common questions \u2014 '/price' \u2192 'Aamcha price list: Product A \u2014 Rs. 500, Product B \u2014 Rs. 800. UPI accepted.' (in Marathi)"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "WhatsApp Business App: Free. For small businesses (single user). Features: business profile, catalogue (500 products), quick replies, labels, greeting",
+              "Download WhatsApp Business (separate app \u2014 can run alongside regular WhatsApp with a different number)",
+              "Business name (consistent with signage/GBP), category (important for discovery), description in Marathi + English, address with pin, business hours, e",
+              "Catalogue: Add products/services with photo, name (Marathi + English), price, description, product code/link",
+              "Quick Replies: Pre-save answers to common questions \u2014 '/price' \u2192 'Aamcha price list: Product A \u2014 Rs. 500, Product B \u2014 Rs. 800. UPI accepted.' (in Mara"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These elements form the operational framework for digital marketing."
+      ]
+    },
+    {
+      "slide_uuid": "25746b65-cebd-40b7-9798-c756b10c44c7",
+      "slide_number": 8,
+      "title": "Implementation Components",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Catalogue: Add products/services with photo, name (Marathi + English), price, description, product code/link",
+            "Quick Replies: Pre-save answers to common questions \u2014 '/price' \u2192 'Aamcha price list: Product A \u2014 Rs. 500, Product B \u2014 Rs. 800. UPI accepted.' (in Marathi)",
+            "Labels: Organise conversations \u2014 'New Customer', 'Regular', 'Bulk Order', 'Payment Pending'"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Catalogue: Add products/services with photo, name (Marathi + English), price, description, product code/link",
+              "Quick Replies: Pre-save answers to common questions \u2014 '/price' \u2192 'Aamcha price list: Product A \u2014 Rs. 500, Product B \u2014 Rs. 800. UPI accepted.' (in Mara",
+              "Labels: Organise conversations \u2014 'New Customer', 'Regular', 'Bulk Order', 'Payment Pending'"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "The implementation components that bridge strategy to execution."
+      ]
+    },
+    {
+      "slide_uuid": "693ac401-e38a-4b7a-8425-cde61ebf8e2c",
+      "slide_number": 9,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "74d894d0-c8d7-42fc-a823-d9c48a06e54f",
+      "slide_number": 10,
+      "title": "Core Mechanisms & Principles",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "3. TRUST BUILT-IN: Messages come from a known contact, not an anonymous ad. In Maharashtra's tier-2/3 towns where trust is the primary purchase driver, a WhatsApp message from the local shopkeeper carries more weight than a Google ad."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "3. TRUST BUILT-IN: Messages come from a known contact, not an anonymous ad. In Maharashtra's tier-2/3 towns where trust is the primary purchase driver, a WhatsApp message from the local shopkeeper carries more weight than a Google ad."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of core mechanisms & principles."
+      ]
+    },
+    {
+      "slide_uuid": "5394ea4f-3509-424d-b2e1-af3943cca2e4",
+      "slide_number": 11,
+      "title": "Industry Structure & Players",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "4. END-TO-END COMMERCE: Product discovery (catalogue), inquiry (chat), negotiation (voice note), payment (UPI integration), delivery confirmation (photo), and repeat order (broadcast) \u2014 all on one platform."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "4. END-TO-END COMMERCE: Product discovery (catalogue), inquiry (chat), negotiation (voice note), payment (UPI integration), delivery confirmation (photo), and repeat order (broadcast) \u2014 all on one platform."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of industry structure & players."
+      ]
+    },
+    {
+      "slide_uuid": "99a7fa4f-1823-41b4-bccb-0b178df82c14",
+      "slide_number": 12,
+      "title": "Framework for Analysis",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "WHATSAPP BUSINESS APP vs. API:\n- WhatsApp Business App: Free. For small businesses (single user). Features: business profile, catalogue (500 products), quick replies, labels, greeting/away messages, broadcast lists (256 contacts max per list). Ideal for: kirana stores, clinics, coaching classes, individual service providers, SHGs. - WhatsApp Business API: Paid. For medium/large businesses."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "WHATSAPP BUSINESS APP vs. API:\n- WhatsApp Business App: Free. For small businesses (single user). Features: business profile, catalogue (500 products), quick replies, labels, greeting/away messages, broadcast lists (256 contacts max per list). Ideal for: kirana stores, clinics, coaching classes, individual service providers, SHGs. - WhatsApp Business API: Paid. For medium/large businesses."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Continuing our exploration of framework for analysis."
+      ]
+    },
+    {
+      "slide_uuid": "7f3592bc-c282-45c3-910d-2198d696e084",
+      "slide_number": 13,
+      "title": "Interactive: WhatsApp Catalog Build",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Each student creates a WhatsApp Business catalog for a hypothetical local business. Must include: 8+ products with prices in INR, Marathi descriptions, product codes, working quick replies for 5 common questions, and a broadcast message draft for a festive offer (Diwali/Ganesh Chaturthi). Peer review for completeness and compliance."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Each student creates a WhatsApp Business catalog for a hypothetical local business. Must include: 8+ products with prices in INR, Marathi descriptions, product codes, working quick replies for 5 commo"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Each student creates a WhatsApp Business catalog for a hypothetical local business. Must include: 8+ products with prices in INR, Marathi descriptions, product codes, working quick replies for 5 common questions, and a broadcast message draft for a festive offer (Diwali/Ganesh Chaturthi). Peer review for completeness and compliance. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "c84e9c0b-59ae-41ae-8b5b-1e740ba861e7",
+      "slide_number": 14,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "WhatsApp. 'WhatsApp Business \u2014 Getting Started Guide'. business.whatsapp.com."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "WhatsApp. 'WhatsApp Business \u2014 Getting Started Guide'. business.whatsapp.com."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "8fb93e8c-6bc7-4365-8dd5-6442d63dd99d",
+      "slide_number": 15,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO5.1: Set up and configure a WhatsApp Business account for a Maharashtra SME: catalogue, product listings,",
+            "LO5.2: Design a WhatsApp marketing funnel: broadcast lists, status updates, catalogue sharing, click-to-Wha",
+            "LO5.3: Calculate ROI for a WhatsApp-first marketing strategy by comparing acquisition costs, response rates"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Set up and configure a WhatsApp Business account for a Maharashtra SME: catalogue, product listings,",
+              "Design a WhatsApp marketing funnel: broadcast lists, status updates, catalogue sharing, click-to-Wha",
+              "Calculate ROI for a WhatsApp-first marketing strategy by comparing acquisition costs, response rates"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "a9e2caed-e389-4719-96b9-26d559d26a76",
+      "slide_number": 16,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: SEO: On-page, Off-page, Technical SEO, and Content Curation. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview SEO: On-page, Off-page, Technical SEO, and Content Curation Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

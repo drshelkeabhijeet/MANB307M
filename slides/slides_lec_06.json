@@ -1,0 +1,362 @@
+{
+  "schema_version": "1.3.0",
+  "presentation_uuid": "991b8062-70d1-41e7-b0fb-91807eb96c9e",
+  "lecture_uuid": "61799a3c-0ff0-4e84-9e28-1252ae8da771",
+  "course_code": "MANB307M",
+  "storyboard_meta": {
+    "total_slides": 9,
+    "total_duration_seconds": 2010,
+    "interactive_slide_indices": [
+      6,
+      8
+    ],
+    "narrative_arc": "progressive_build",
+    "target_audience": "undergraduate",
+    "session_type": "core_lecture"
+  },
+  "defensive_guardrails": {
+    "max_words_per_slide": 90,
+    "max_bullets_per_slide": 8,
+    "interactive_interval_seconds": 420,
+    "negative_space_target_pct": 40,
+    "min_font_size_pt": 18
+  },
+  "design_tokens": {
+    "theme": "uncover",
+    "color_scheme": "dark"
+  },
+  "slides": [
+    {
+      "slide_uuid": "d88418b0-2512-4d6f-81dd-f698d64e6152",
+      "slide_number": 1,
+      "title": "SEO: On-page, Off-page, Technical SEO, and Content Curation",
+      "layout_type": "HERO",
+      "instructional_intent": "attention_hook",
+      "content_blocks": [
+        {
+          "block_type": "title",
+          "block_data": "SEO: On-page, Off-page, Technical SEO, and Content Curation"
+        },
+        {
+          "block_type": "subtitle",
+          "block_data": "MANB307M \u00b7 Digital Marketing"
+        },
+        {
+          "block_type": "context",
+          "block_data": "SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE \u2014 Keyword research (include vernacular/Hinglish: 'best p"
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "title",
+          "block_metadata": {
+            "values": [
+              "SEO: On-page, Off-page, Technical SEO, and Content Curation"
+            ]
+          }
+        },
+        {
+          "block_type": "subtitle",
+          "block_metadata": {
+            "values": [
+              "MANB307M Digital Marketing SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE \u2014 Keyword research (include vernacular/Hinglish: 'best p"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "ai_image_prompt",
+        "asset_specification": "Indian marketplace digital transformation: a modern smartphone displaying Hindi/Marathi apps alongside a traditional shop, vibrant colours, warm lighting, Indian street context"
+      },
+      "speaker_notes": [
+        "Welcome to SEO: On-page, Off-page, Technical SEO, and Content Curation. Today we explore digital marketing through the lens of Indian businesses \u2014 from kirana stores to startups. Ask students: what's the last product you discovered online?"
+      ]
+    },
+    {
+      "slide_uuid": "3647d32c-d4e8-4be6-929f-c7eefa945d6e",
+      "slide_number": 2,
+      "title": "Session Agenda",
+      "layout_type": "AGENDA",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_data": [
+            "LO6.1: Apply on-page SEO: keywords, meta tags, header structure, internal linking, imag",
+            "LO6.2: Explain off-page SEO: backlink building, digital PR, guest posting, and local SE",
+            "LO6.3: Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.",
+            "LO6.4: Differentiate content creation from content curation, and build a curation strat"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "agenda",
+          "block_metadata": {
+            "values": [
+              "Apply on-page SEO: keywords, meta tags, header structure, internal linking, imag",
+              "Explain off-page SEO: backlink building, digital PR, guest posting, and local SE",
+              "Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.",
+              "Differentiate content creation from content curation, and build a curation strat"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "We have 4 learning objectives today. The flow moves from understanding to application to evaluation."
+      ]
+    },
+    {
+      "slide_uuid": "30b29c89-8200-4931-b466-492475bca5bd",
+      "slide_number": 3,
+      "title": "Understanding the Landscape",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE \u2014 Keyword research (include vernacular/Hinglish: 'best phone under 15000', 'Diwali offers'), title tags, meta descriptions, header hierarchy (H1\u2192H2\u2192H3), image alt-text, and schema markup for rich snippets. 2. OFF-PAGE \u2014 Backlinks from Times of India/YourStory > 100 low-quality links."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "SEO increases organic search traffic. THREE PILLARS: 1. ON-PAGE \u2014 Keyword research (include vernacular/Hinglish: 'best phone under 15000', 'Diwali offers'), title tags, meta descriptions, header hierarchy (H1\u2192H2\u2192H3), image alt-text, and schema markup for rich snippets. 2. OFF-PAGE \u2014 Backlinks from Times of India/YourStory > 100 low-quality links."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore understanding the landscape."
+      ]
+    },
+    {
+      "slide_uuid": "50dcdd06-223c-4253-8997-9ac218dc27fe",
+      "slide_number": 4,
+      "title": "Evolution & Historical Context",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Digital PR through data-driven stories (Razorpay's 'Era of Rising Retail'). Guest posting on Inc42, YourStory. Local SEO via Google My Business. 3. TECHNICAL \u2014 XML sitemap, robots.txt, HTTPS, canonical tags, mobile-first, Core Web Vitals. CONTENT CURATION: Finding, organising, and sharing existing content with added commentary. Social Samosa built its following through curation."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Digital PR through data-driven stories (Razorpay's 'Era of Rising Retail'). Guest posting on Inc42, YourStory. Local SEO via Google My Business. 3. TECHNICAL \u2014 XML sitemap, robots.txt, HTTPS, canonical tags, mobile-first, Core Web Vitals. CONTENT CURATION: Finding, organising, and sharing existing content with added commentary. Social Samosa built its following through curation."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's explore evolution & historical context."
+      ]
+    },
+    {
+      "slide_uuid": "f562a655-ddb5-4ff8-9b81-03e74befc3db",
+      "slide_number": 5,
+      "title": "Digital Marketing in Practice",
+      "layout_type": "CONCEPT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "concept",
+          "block_data": "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "concept",
+          "block_metadata": {
+            "values": [
+              "Indian brands like Zomato, Nykaa, boAt, and Mamaearth demonstrate these principles through measurable outcomes \u2014 driving growth via integrated digital strategies that span SEO, social media, content, and paid channels."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 120
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Real Indian case examples bring today's frameworks to life. Consider how these brands executed their digital transformation."
+      ]
+    },
+    {
+      "slide_uuid": "f029903c-ac67-4577-9a0b-c3ac42f15483",
+      "slide_number": 6,
+      "title": "Interactive: SEO Audit Practical",
+      "layout_type": "CASE_STUDY",
+      "instructional_intent": "interactive_exercise",
+      "content_blocks": [
+        {
+          "block_type": "activity",
+          "block_data": "Students audit a staging website: meta tags, heading hierarchy, broken links, page speed. Produce a prioritised fix list."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "activity",
+          "block_metadata": {
+            "values": [
+              "Students audit a staging website: meta tags, heading hierarchy, broken links, page speed. Produce a prioritised fix list."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "progressive",
+        "pacing_seconds": 1200
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Time to apply. Students audit a staging website: meta tags, heading hierarchy, broken links, page speed. Produce a prioritised fix list. This exercise connects theory to practice."
+      ]
+    },
+    {
+      "slide_uuid": "5b2e1238-f8bc-4286-800e-8ae709151f1a",
+      "slide_number": 7,
+      "title": "Key References & Further Reading",
+      "layout_type": "FRAMEWORK",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "framework",
+          "block_data": [
+            "Clarke, A. (2023). SEO 2023: Learn Search Engine Optimization."
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "framework",
+          "block_metadata": {
+            "values": [
+              "Clarke, A. (2023). SEO 2023: Learn Search Engine Optimization."
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 150
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "These readings provide deeper exploration of today's topics."
+      ]
+    },
+    {
+      "slide_uuid": "39e1e327-258f-4979-b3bd-bc345e282eb0",
+      "slide_number": 8,
+      "title": "Key Takeaways",
+      "layout_type": "KEY_TAKEAWAYS",
+      "instructional_intent": "reflection",
+      "content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_data": [
+            "LO6.1: Apply on-page SEO: keywords, meta tags, header structure, internal linking, image alt-text, and sche",
+            "LO6.2: Explain off-page SEO: backlink building, digital PR, guest posting, and local SEO \u2014 with emphasis on",
+            "LO6.3: Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.txt, canonical tags,",
+            "LO6.4: Differentiate content creation from content curation, and build a curation strategy that positions t"
+          ]
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "takeaways",
+          "block_metadata": {
+            "values": [
+              "Apply on-page SEO: keywords, meta tags, header structure, internal linking, image alt-text, and sche",
+              "Explain off-page SEO: backlink building, digital PR, guest posting, and local SEO \u2014 with emphasis on",
+              "Diagnose technical SEO issues: crawlability, indexability, XML sitemaps, robots.txt, canonical tags,",
+              "Differentiate content creation from content curation, and build a curation strategy that positions t"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 90
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Let's recap. If you remember nothing else from today, remember these points. They connect to the course outcomes and will appear in assessments."
+      ]
+    },
+    {
+      "slide_uuid": "0e787c7a-8fd4-45af-9b14-133b24b1729c",
+      "slide_number": 9,
+      "title": "Next Session",
+      "layout_type": "NEXT",
+      "instructional_intent": "content_delivery",
+      "content_blocks": [
+        {
+          "block_type": "next",
+          "block_data": "Preview: Social Media Platforms: Facebook, Instagram, LinkedIn, Twitter/X, YouTube, TikTok Alternatives. Complete assigned readings and come prepared with questions."
+        }
+      ],
+      "semantic_content_blocks": [
+        {
+          "block_type": "next",
+          "block_metadata": {
+            "values": [
+              "Preview Social Media Platforms: Facebook, Instagram, LinkedIn, Twitter/X, YouTube, TikTok Alternatives Complete readings bring questions"
+            ]
+          }
+        }
+      ],
+      "delivery_dynamics": {
+        "reveal_strategy": "all_at_once",
+        "pacing_seconds": 60
+      },
+      "visual_asset": {
+        "type": "none"
+      },
+      "speaker_notes": [
+        "Next session builds on today's foundation. The readings will prepare you for deeper discussion."
+      ]
+    }
+  ]
+}

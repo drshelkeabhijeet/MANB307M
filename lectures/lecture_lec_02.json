@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "1b90b225-1d85-46d2-a01d-cd9ec50191ec",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_02",
+  "lecture_title": "Understanding the Indian Digital Consumer",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.1",
+    "307M.3"
+  ],
+  "content": "India is not one market \u2014 it is a dozen markets, each with distinct digital behaviour. Understanding these segments is the foundation of effective digital marketing.\n\nCONSUMER SEGMENTS:\n\n1. THE METRO PROFESSIONAL (Mumbai, Pune, Thane): English-dominant, high disposable income, multi-device (phone + laptop + smart TV), heavy Instagram and LinkedIn use, comfortable with online transactions, influenced by global trends and premium positioning. Monthly digital transaction value: Rs. 25,000-50,000+.\n\n2. THE TIER-2 ASPIRANT (Aurangabad, Nashik, Kolhapur): Hinglish/Marathi-dominant, mobile-first (80%+ smartphone only), price-sensitive but brand-aware, heavy WhatsApp and YouTube use, growing comfort with UPI and COD, influenced by regional influencers and peer recommendations. Monthly digital transaction value: Rs. 5,000-15,000.\n\n3. THE RURAL ADOPTER (Marathwada villages \u2014 Parbhani, Beed, Osmanabad, Hingoli): Marathi-dominant, mobile-only (often a shared device), low data consumption, primarily WhatsApp and YouTube, cash-preferred but UPI adoption growing fast, influenced by village-level WhatsApp groups, local shopkeepers, and family. Monthly digital transaction value: Rs. 500-3,000.\n\nTHE INDIAN DIGITAL CONSUMER JOURNEY:\n\nDISCOVERY: 80% of Indian consumers start their purchase journey on Google or YouTube. But in rural Maharashtra, WhatsApp forwards and group recommendations are equally powerful discovery channels. A farmer learns about a new pesticide not from an ad, but from a WhatsApp video shared by another farmer in his mandal.\n\nEVALUATION: Indians trust people over brands \u2014 12x more. YouTube reviews in Marathi, family WhatsApp group recommendations, and the local shopkeeper's advice carry more weight than celebrity endorsements. Google My Business ratings (4.0+ stars) are the new word-of-mouth.\n\nPURCHASE: UPI now accounts for 60%+ of digital transactions. But Cash on Delivery (COD) still dominates in tier-3/rural areas where trust in online payment is building. Smart marketers offer both.\n\nPOST-PURCHASE: WhatsApp is the default customer service channel in India. A coaching class sends study material via WhatsApp. A clinic sends appointment reminders. A kirana store takes repeat orders. Google ratings and reviews are the new 'customer feedback form'.\n\nTHE AURANGABAD PERSONA STUDY:\nPriya, 24, recently completed her MBA and works at a manufacturing unit in Waluj MIDC. She earns Rs. 35,000/month. Her digital day: wakes up, checks WhatsApp (family groups + office), scrolls Instagram (30 min during commute), uses Google for work research, watches YouTube in the evening (Marathi comedy + English business content), shops on Flipkart/Myntra (COD, Rs. 2,000-5,000/month), pays rent and bills via UPI. Her last purchase journey: saw a dress on an Instagram Reel by a Marathi influencer \u2192 searched on Myntra \u2192 checked reviews \u2192 shared screenshot on best-friend WhatsApp group \u2192 bought via COD. Key insight: peer validation via WhatsApp was the final trigger.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "73922264-9e8a-425f-ad7d-abf3298ce2ec",
+      "lo_id": "LO2.1",
+      "statement": "Segment the Indian digital consumer by geography (metro vs. tier-2 vs. rural), language (English vs. vernacular vs. Hinglish), income, device, and behaviour \u2014 with specific data for Maharashtra regions.",
+      "blooms_level": "analyze"
+    },
+    {
+      "lo_uuid": "d16927fe-987d-475e-9f3c-4f18aa5afac8",
+      "lo_id": "LO2.2",
+      "statement": "Map the Indian consumer's digital journey: discovery (Google, YouTube, WhatsApp), evaluation (reviews, peer groups, influencer content), purchase (UPI, COD, EMI), and post-purchase (WhatsApp support, Google ratings).",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "cb03e107-ef1d-4745-b685-99525ca3e0a8",
+      "lo_id": "LO2.3",
+      "statement": "Design a digital persona for a rural/semi-urban Maharashtra consumer \u2014 a farmer, a student, a homemaker, or a small shopkeeper \u2014 identifying their digital touchpoints, trust signals, and purchase triggers.",
+      "blooms_level": "create"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Understanding the Indian Digital Consumer"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "dfed35ae-9381-41ca-bf06-6aa55e3e3cbe",
+      "component_type": "Persona Building Workshop",
+      "description": "In groups of 3, build a detailed digital persona for one of: (a) a 35-year-old farmer in Jalna district, (b) a 22-year-old female student in Aurangabad, (c) a 45-year-old kirana store owner in Nanded. Map their digital day \u2014 which apps, what times, what languages, what triggers a purchase. Present in 3-minute pitches.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "9b853177-6a36-4454-9fb3-52e436fac62e",
+      "reference_citations": "BCG + Google (2023). 'The Digital Future of India: Consumer Segmentation Report'.",
+      "reading_type": "Industry Report"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.3.0",
+  "course_id": "6d3f8a2b-c91e-4e57-a1d2-7f4c8b9e0a3d",
+  "course_code": "MANB307M",
+  "course_title": "Digital Marketing",
+  "credit_distribution": {"lectures_per_week": 2, "tutorials_per_week": 1, "practicals_per_week": 0, "total_credits": 3.0},
+  "academic_calendar": {"semester_weeks": 15, "lecture_duration_minutes": 50, "lab_duration_minutes": 0},
+  "pedagogical_profile": {
+    "frameworks": ["Backward Design", "Constructive Alignment", "Bloom's Revised Taxonomy"],
+    "accreditation": {"type": "AICTE / NEP 2020", "nep_2020_aligned": true, "aicte_aligned": true}
+  },
+  "program_outcomes": [
+    {"po_id": "PO1", "statement": "Strategic Thinking and Managerial Decision-Making: Apply strategic frameworks to analyse business situations, evaluate alternatives, and make informed managerial decisions in complex environments."},
+    {"po_id": "PO2", "statement": "Analytical and Data-Driven Problem Solving: Collect, analyse, and interpret quantitative and qualitative data to diagnose business problems and recommend evidence-based solutions."},
+    {"po_id": "PO3", "statement": "Digital and Technological Fluency: Select and apply appropriate digital tools, platforms, and technologies to achieve business objectives in an increasingly digital economy."},
+    {"po_id": "PO4", "statement": "Ethical, Social, and Inclusive Leadership: Demonstrate ethical reasoning, social responsibility, and commitment to inclusive growth in business decisions, respecting diverse stakeholders and communities."},
+    {"po_id": "PO5", "statement": "Communication and Presentation Skills: Communicate ideas effectively in written, oral, and digital formats across languages and platforms, adapting to diverse audiences."},
+    {"po_id": "PO6", "statement": "Entrepreneurial and Local Business Application: Apply entrepreneurial thinking and management knowledge to create, grow, and sustain local businesses, MSMEs, cooperatives, and rural enterprises."}
+  ],
+  "course_outcomes": [
+    {
+      "co_uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "co_id": "CO1",
+      "statement": "Analyse the Indian digital ecosystem — Jio, UPI, WhatsApp, ONDC — to identify affordable digital strategies for MSMEs and rural enterprises.",
+      "blooms_level": "analyze",
+      "po_mapping": {"PO1": 3, "PO3": 3, "PO6": 2},
+      "mapping_justification": "CO1 requires strategic evaluation of digital infrastructure (PO1:3), deep understanding of digital platforms and their business applications (PO3:3), and contextualisation for MSMEs and rural enterprises (PO6:2)."
+    },
+    {
+      "co_uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "co_id": "CO2",
+      "statement": "Apply SEO, Google My Business, and YouTube techniques to improve local discoverability of small businesses and cooperatives.",
+      "blooms_level": "apply",
+      "po_mapping": {"PO2": 3, "PO3": 3, "PO6": 2},
+      "mapping_justification": "CO2 demands data-driven keyword research and performance measurement (PO2:3), hands-on use of Google and YouTube platforms (PO3:3), and direct application to local businesses and cooperatives (PO6:2)."
+    },
+    {
+      "co_uuid": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "co_id": "CO3",
+      "statement": "Design WhatsApp Business, Instagram, and YouTube campaigns for Tier-2/3 city and rural markets considering low bandwidth and vernacular content.",
+      "blooms_level": "create",
+      "po_mapping": {"PO3": 3, "PO5": 2, "PO6": 3},
+      "mapping_justification": "CO3 requires mastery of digital platform features and constraints (PO3:3), creative communication in vernacular languages across formats (PO5:2), and direct entrepreneurial application for underserved markets (PO6:3)."
+    },
+    {
+      "co_uuid": "d4e5f6a7-b8c9-0123-defa-234567890123",
+      "co_id": "CO4",
+      "statement": "Evaluate paid advertising options — Google Ads, boosted posts, YouTube promotions — to maximise ROI on budgets of Rs. 5,000–50,000 per month.",
+      "blooms_level": "evaluate",
+      "po_mapping": {"PO1": 2, "PO2": 3, "PO6": 2},
+      "mapping_justification": "CO4 involves strategic budget allocation decisions (PO1:2), rigorous cost-benefit analysis and metric interpretation (PO2:3), and practical ROI calculation for small-business contexts (PO6:2)."
+    },
+    {
+      "co_uuid": "e5f6a7b8-c9d0-1234-efab-345678901234",
+      "co_id": "CO5",
+      "statement": "Critique digital marketing performance using free tools and design simple A/B tests for small business websites and WhatsApp catalogs.",
+      "blooms_level": "evaluate",
+      "po_mapping": {"PO2": 3, "PO3": 2, "PO5": 1},
+      "mapping_justification": "CO5 focuses on analytical evaluation of campaign data and experimental design (PO2:3), proficiency with analytics platforms (PO3:2), and presenting findings clearly (PO5:1)."
+    },
+    {
+      "co_uuid": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+      "co_id": "CO6",
+      "statement": "Create an ethical, inclusive digital marketing plan for a real Indian MSME, cooperative, or rural enterprise — output accepted in English, Marathi, or Hindi.",
+      "blooms_level": "create",
+      "po_mapping": {"PO1": 3, "PO4": 3, "PO5": 2, "PO6": 3},
+      "mapping_justification": "CO6 synthesises strategic planning for a real business (PO1:3), embeds ethical considerations and inclusive growth principles (PO4:3), requires persuasive multilingual communication (PO5:2), and directly serves local enterprise development (PO6:3)."
+    }
+  ],
+  "co_po_articulation_matrix": {
+    "description": "CO-PO Articulation Matrix for MANB307M Digital Marketing. Scale: 3 = Strong mapping (CO directly addresses the PO through substantial learning activities and assessment). 2 = Moderate mapping (CO contributes to PO development through specific components). 1 = Light mapping (CO touches on PO tangentially). 0 = No direct mapping.",
+    "matrix": {
+      "CO1": {"PO1": 3, "PO2": 0, "PO3": 3, "PO4": 0, "PO5": 0, "PO6": 2},
+      "CO2": {"PO1": 0, "PO2": 3, "PO3": 3, "PO4": 0, "PO5": 0, "PO6": 2},
+      "CO3": {"PO1": 0, "PO2": 0, "PO3": 3, "PO4": 0, "PO5": 2, "PO6": 3},
+      "CO4": {"PO1": 2, "PO2": 3, "PO3": 0, "PO4": 0, "PO5": 0, "PO6": 2},
+      "CO5": {"PO1": 0, "PO2": 3, "PO3": 2, "PO4": 0, "PO5": 1, "PO6": 0},
+      "CO6": {"PO1": 3, "PO2": 0, "PO3": 0, "PO4": 3, "PO5": 2, "PO6": 3}
+    },
+    "totals": {
+      "CO1": 8, "CO2": 8, "CO3": 8, "CO4": 7, "CO5": 6, "CO6": 11,
+      "PO1": 8, "PO2": 9, "PO3": 11, "PO4": 3, "PO5": 5, "PO6": 12
+    },
+    "attainment_targets": {
+      "PO1_Strategic_Thinking": {"target": "60%", "measured_by": "CO1 + CO4 + CO6 weighted average"},
+      "PO2_Analytical_Problem_Solving": {"target": "65%", "measured_by": "CO2 + CO4 + CO5 weighted average"},
+      "PO3_Digital_Fluency": {"target": "70%", "measured_by": "CO1 + CO2 + CO3 + CO5 weighted average"},
+      "PO4_Ethical_Leadership": {"target": "60%", "measured_by": "CO6 weighted average"},
+      "PO5_Communication": {"target": "60%", "measured_by": "CO3 + CO5 + CO6 weighted average"},
+      "PO6_Entrepreneurial_Application": {"target": "70%", "measured_by": "CO1 + CO2 + CO3 + CO4 + CO6 weighted average"}
+    }
+  },
+  "assessment_co_po_alignment": [
+    {"assessment": "Class Participation & Case Discussions", "weight": "15%", "mapped_cos": ["CO1", "CO3", "CO6"], "mapped_pos": ["PO1", "PO5", "PO6"], "justification": "Case discussions develop strategic thinking (PO1), oral communication skills (PO5), and entrepreneurial insight (PO6) through analysis of Indian MSME and cooperative cases."},
+    {"assessment": "Google My Business + SEO Assignment", "weight": "15%", "mapped_cos": ["CO2"], "mapped_pos": ["PO2", "PO3", "PO6"], "justification": "Hands-on GMB setup and vernacular SEO audit builds analytical and digital fluency (PO2, PO3) while directly serving local business discoverability (PO6)."},
+    {"assessment": "WhatsApp/Instagram Campaign Design", "weight": "15%", "mapped_cos": ["CO3"], "mapped_pos": ["PO3", "PO5", "PO6"], "justification": "Designing platform-native campaigns for tier-2/3 audiences develops digital fluency (PO3), creative communication (PO5), and entrepreneurial marketing skills (PO6)."},
+    {"assessment": "Mid-Term Examination", "weight": "20%", "mapped_cos": ["CO1", "CO2", "CO3"], "mapped_pos": ["PO1", "PO2", "PO3", "PO6"], "justification": "Case-based exam assessing strategic analysis (PO1), data interpretation (PO2), platform knowledge (PO3), and MSME context application (PO6)."},
+    {"assessment": "Capstone: Digital Marketing Plan", "weight": "25%", "mapped_cos": ["CO1", "CO2", "CO3", "CO4", "CO5", "CO6"], "mapped_pos": ["PO1", "PO2", "PO3", "PO4", "PO5", "PO6"], "justification": "The capstone integrates all COs and POs — strategy (PO1), analytics (PO2), digital tools (PO3), ethics (PO4), presentation (PO5), and local enterprise development (PO6) — into a single real-world deliverable."},
+    {"assessment": "End-Term Examination", "weight": "10%", "mapped_cos": ["CO5", "CO6"], "mapped_pos": ["PO1", "PO2", "PO4"], "justification": "Scenario-based exam focusing on analytical reasoning (PO2), ethical decision-making (PO4), and strategic evaluation (PO1) drawn from Marathwada business contexts."}
+  ],
+  "syllabus_outline": [
+    {"unit_uuid": "e5f6a7b8-c9d0-1234-efab-345678901234", "unit_number": 1, "title": "Digital India and the Indian Consumer", "hours_allocated": 9},
+    {"unit_uuid": "f6a7b8c9-d0e1-2345-fabc-456789012345", "unit_number": 2, "title": "Website, Content, and WhatsApp Marketing", "hours_allocated": 9},
+    {"unit_uuid": "a7b8c9d0-e1f2-3456-abcd-567890123456", "unit_number": 3, "title": "Social Media Marketing", "hours_allocated": 12},
+    {"unit_uuid": "b8c9d0e1-f2a3-4567-bcde-678901234567", "unit_number": 4, "title": "SEM and Email Marketing", "hours_allocated": 9},
+    {"unit_uuid": "c9d0e1f2-a3b4-5678-cdef-789012345678", "unit_number": 5, "title": "Analytics, CRO, and Trends", "hours_allocated": 9}
+  ]
+}

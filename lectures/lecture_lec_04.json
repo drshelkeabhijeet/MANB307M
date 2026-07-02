@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.3.0",
+  "lecture_uuid": "63e1017f-0054-4fb4-8d37-45ab49b3f25f",
+  "course_code": "MANB307M",
+  "lecture_id": "LEC_04",
+  "lecture_title": "Vernacular Content Marketing and YouTube Strategy",
+  "duration_minutes": 50,
+  "target_co_ids": [
+    "307M.2",
+    "307M.3"
+  ],
+  "content": "India's internet is going vernacular. 90% of new internet users in India prefer content in their native language. In Maharashtra, Marathi content consumption on YouTube alone grew 170% between 2020-2024. If you're only creating content in English, you're invisible to the majority.\n\nTHE VERNACULAR CONTENT OPPORTUNITY:\n\n1. MASSIVE UNDERSERVED AUDIENCE: There are 83 million Marathi speakers in India. Yet Marathi-language business content is scarce compared to English. A Marathi video about 'GST registration for small business' has far less competition than the same in English \u2014 and reaches the exact audience that needs it.\n\n2. HIGHER ENGAGEMENT: Vernacular content consistently outperforms English content on engagement metrics in non-metro Maharashtra. A Marathi Facebook post gets 2-3x more comments and shares than an English post for the same business. People comment, share, and trust content in their mother tongue.\n\n3. THE WHATSAPP FACTOR: Marathi content spreads organically through WhatsApp groups \u2014 the primary distribution channel for tier-2/3 Maharashtra. A helpful Marathi video about 'Paani filtration plant setup' (water filtration setup) shared in a farmers' WhatsApp group reaches the exact target audience at zero distribution cost.\n\nVERNACULAR CONTENT TYPES FOR BUSINESS:\n\n- SHORT-FORM VIDEO (60 seconds): YouTube Shorts and Instagram Reels in Marathi. Product demos, customer testimonials, quick tips. A Beed-based fertiliser shop showing 'How to test soil pH at home' in Marathi.\n- HOW-TO BLOGS (500-800 words): Written in Marathi or Hinglish. Example: '\u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u092e\u0927\u094d\u092f\u0947 GST \u0930\u091c\u093f\u0938\u094d\u091f\u094d\u0930\u0947\u0936\u0928 \u0915\u0938\u0947 \u0915\u0930\u093e\u0935\u0947 \u2014 Step by Step Guide' (How to do GST registration in Aurangabad).\n- INFOGRAPHICS: Visual, shareable, language-agnostic. Crop cycle calendars, loan eligibility checklists, UPI safety tips \u2014 in Marathi text.\n- WHATSAPP BROADCASTS: Short Marathi messages with images. Weekly market price updates from a Jalna APMC trader to farmers.\n\nYOUTUBE STRATEGY FOR LOCAL BUSINESS:\n\nYouTube is India's second-largest search engine and the most-used social platform by reach (450M+ Indian users monthly). For Maharashtra businesses, it's an underutilised goldmine.\n\n1. CHANNEL SETUP: Name in Marathi + English (helps discovery in both scripts). About section: first 2 lines determine what shows in search \u2014 pack with keywords. Channel art: clean, professional, with contact info.\n\n2. VIDEO TYPES THAT WORK:\n- PRODUCT DEMOS: 'Himroo saree kaise banti hai \u2014 full process' (How Himroo sarees are made \u2014 full process). 10-15 minutes, close-up shots, Marathi narration.\n- CUSTOMER TESTIMONIALS: 3-5 minute talking-head videos. Real customers, real Marathi, real results. Most trusted format.\n- HOW-TO / EDUCATIONAL: 'Jalna orange sheti \u2014 complete guide for beginners'. Position yourself as the expert.\n- BEHIND THE SCENES: Factory tour, farm walk, workshop process. Humanises the brand. Builds trust.\n\n3. MARATHI YOUTUBE SEO:\n- Title: Include primary Marathi keyword + English transliteration. 'Himroo Saree Online Shopping Aurangabad \u2014 \u0914\u0930\u0902\u0917\u093e\u092c\u093e\u0926 \u0939\u093f\u092e\u0930\u0942 \u0938\u093e\u0921\u0940 \u0911\u0928\u0932\u093e\u0907\u0928'\n- Description: First 2-3 lines in Marathi (these show in search preview). Include phone/WhatsApp number.\n- Tags: Mix of Marathi, English, and Hinglish keywords.\n- Thumbnails: Marathi text on thumbnail (large, bold, 2-3 words max). Face close-ups with expressions work best.\n- Captions: Add Marathi captions. 70% of Indian viewers watch with sound off in public.\n\nSUCCESSFUL MARATHI CONTENT CREATORS:\n- BHADIPA: Marathi comedy/sketch channel (4M+ subscribers). The lesson: relatable, culturally rooted content wins.\n- Marathi recipe channels (MadhurasRecipe, 2M+): The lesson: niche content in vernacular dominates. English recipe channels have far more competition.\n- Farmer YouTubers: 'Shetkari Bhatkanti' (Maharashtra farmer travel vlogs), 'Agri Doctor' (farming tips in Marathi). The lesson: expert content in vernacular reaches audiences that English content can never touch.\n\nTHE PURNA (PARBHANI) STORY:\nA small organic fertiliser manufacturer in Purna, Parbhani district, started a YouTube channel posting 10-minute Marathi videos about organic farming techniques. In 14 months: 42,000 subscribers, 2.1M total views, and \u2014 critically \u2014 walk-in orders from farmers across 6 districts who discovered them via YouTube search. Total spend on the channel: Rs. 0 (shot on a Rs. 12,000 smartphone). The content itself became the marketing.",
+  "learning_objectives": [
+    {
+      "lo_uuid": "42c7d441-fcc7-47c6-ab59-bf98c072f733",
+      "lo_id": "LO4.1",
+      "statement": "Develop a vernacular content strategy for a Maharashtra MSME \u2014 selecting Marathi/Hinglish content types (blog, video, WhatsApp forward, Instagram Reel), topics, and distribution channels based on target audience language preference.",
+      "blooms_level": "apply"
+    },
+    {
+      "lo_uuid": "1d90798f-12fb-4482-ab4b-430479435a88",
+      "lo_id": "LO4.2",
+      "statement": "Create a YouTube content plan for a local business: channel setup, video types (product demos, testimonials, how-to, behind-the-scenes), Marathi title/description/thumbnail best practices, and YouTube SEO for regional languages.",
+      "blooms_level": "create"
+    },
+    {
+      "lo_uuid": "241b4509-fb41-494a-b38a-eb133da4fbcf",
+      "lo_id": "LO4.3",
+      "statement": "Analyse successful vernacular content creators in Maharashtra \u2014 Marathi YouTube channels (Bhadipa, Marathi recipe channels, local news), farmer YouTubers, and regional influencers \u2014 extracting strategies applicable to business marketing.",
+      "blooms_level": "analyze"
+    }
+  ],
+  "pre_requisites": [
+    "Basic prerequisite definitions for Vernacular Content Marketing and YouTube Strategy"
+  ],
+  "active_learning_components": [
+    {
+      "component_uuid": "efcce910-65ee-4bc8-ad22-de8c59f5f1a6",
+      "component_type": "Vernacular Video Sprint",
+      "description": "In pairs, script and storyboard a 60-second Marathi YouTube Short promoting a local business (choose from: Aurangabad Himroo weaver, Jalna orange farmer, Beed papad SHG, Parbhani coaching class). Record a draft on phone if comfortable. Focus: hook in first 3 seconds, clear CTA, Marathi captions.",
+      "duration_minutes": 20
+    }
+  ],
+  "readings": [
+    {
+      "reading_uuid": "006e927f-f3b1-4554-8dfe-57bd5439d1f5",
+      "reference_citations": "Google + KPMG (2024). 'Indian Languages \u2014 Defining India's Internet: Content Creation Trends'.",
+      "reading_type": "Industry Report"
+    }
+  ]
+}
